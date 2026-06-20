@@ -1,14 +1,18 @@
 # Markiona, Puppeteer of Death
 
-**Category**: Bosses
+**Categories:** Bosses, Enemies, Overture, Puppets
 
----
+## Properties
 
-- **location**: Krat Greenhouse, Greenhouse Interior
-- **items**: -Macabre Puppeteer's Ergo
--Markiona's Key (x1)
-- **ergo**: Markiona's Key
-    -Markiona Puppeteer of Death** is the second boss in the Overture expansion of *Lies of P*. She is located in the Krat Greenhouse in Greenhouse Interior and is fought alongside **Queen's Arche Puppet**.
+| Property | Value |
+|----------|-------|
+| Image | Markiona Close Up.jpg |
+| Location | Krat Greenhouse, Greenhouse Interior |
+| Items | *Macabre Puppeteer's Ergo
+*Markiona's Key (x1) |
+| Ergo | Markiona's Key 25px |
+
+**Markiona Puppeteer of Death** is the second boss in the Overture expansion of *Lies of P*. She is located in the Krat Greenhouse in Greenhouse Interior and is fought alongside **Queen's Arche Puppet**.
 
     1. History
       1. Backstory
@@ -17,17 +21,11 @@ Markiona was a master puppeteer and was revolutionary in her field. Growing up, 
 Markiona's experiments left her at odds with the Legendary Stalker, Lea Monad.
       1. Overture
 
-
     1. Gameplay
 TBD
 
     1. Gallery
 
-Puppeteer Markiona.jpg
-Markiona Puppeteer of Death.jpeg
-
-
     1. Achievement/Trophy
-
 
 ru:Командующий Парадом

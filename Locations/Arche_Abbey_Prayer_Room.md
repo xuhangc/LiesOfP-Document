@@ -1,17 +1,21 @@
 # Arche Abbey Prayer Room
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Arche Abbey Broken RiftAscension Bridge
-    -Arche Abbey Prayer Room** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Arche Abbey Prayer Room.jpeg |
+| Transitions | Arche Abbey Broken Rift
+Ascension Bridge |
+
+**Arche Abbey Prayer Room** is a location in *Lies of P*. 
 
     1. Walkthrough
 
-
     1. Characters
--Test Subject 826
+- Test Subject 826
 
     1. Enemies
 

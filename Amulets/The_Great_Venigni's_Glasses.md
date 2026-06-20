@@ -1,10 +1,14 @@
 # The Great Venigni's Glasses
 
-**Category**: Amulets
+**Categories:** Accessory, Costumes, Equipment
 
----
+## Properties
 
-- **category**: Accessory
+| Property | Value |
+|----------|-------|
+| Image | The Great Venigni's Glasses.png |
+| Category | Accessory |
+
 The **The Great Venigni's Glasses** is an outfit accessory in *Lies of P*. It is obtained by pre-ordering the game or by purchasing the Lies of P: Deluxe Edition/Upgrade.
 
     1. Description

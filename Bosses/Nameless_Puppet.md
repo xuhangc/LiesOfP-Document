@@ -1,11 +1,18 @@
 # Nameless Puppet
 
-**Category**: Bosses
+**Categories:** Bosses, Enemies, Puppets, Stubs
 
----
+## Properties
 
-- **location**: Under the Abyss
-- **items**: *Nameless Puppet's Ergo
+| Property | Value |
+|----------|-------|
+| Image | Nameless Puppet Phase 1.jpeg |
+| Location | Under the Abyss |
+| Items | *Nameless Puppet's Ergo |
+
+## In-Game Description
+
+*I'm disappointed in you.. I didn't mean for this to happen. I believed you were a good boy... If you refuse, then I'll have to retrieve it myself.|Geppetto*
 
 The **Nameless Puppet** is the optional final boss in *Lies of P*. It is fought after defeating Simon Manus, Awakened God if Pinocchio refuses to give Geppetto his heart. It is a puppet created from the converted corpse of Geppetto's dead son Carlo. 
 
@@ -15,7 +22,7 @@ The Nameless Puppet was the first puppet ever created by Geppetto in his attempt
 This eventually resulted in the creation of Pinocchio. To accelerate the puppet's growth rate and remove any potential obstacles, Geppetto instigated the Puppet Frenzy, causing the majority of Krat's population to be killed. However, Simon Manus and the Alchemists proved to be a major obstacle in Geppetto's plan. With Simon no longer in the picture, Geppetto believed there was nothing that could stop him from seeing his son again.
 
     1. Description
--The nameless puppet was the first puppet made by the old man that was mounted with a P-Organ. Its Ergo efficiency was not just unremarkable, it was destructive; thus the nameless puppet was not chosen for the boy's body and sealed away.*
+*The nameless puppet was the first puppet made by the old man that was mounted with a P-Organ. Its Ergo efficiency was not just unremarkable, it was destructive; thus the nameless puppet was not chosen for the boy's body and sealed away.*
 
     1. Gameplay
 In the opening cutscene, if Pinocchio chooses to refuse to give Geppetto his heart, the latter becomes furious and opens the trunk. Removing his glove, Geppetto reveals a control device built into his left hand that manifests glowing blue strings that link to the Nameless Puppet, which rises from the trunk and begins the fight.
@@ -33,15 +40,17 @@ Once about half of this health bar is depleted, the puppet convulses and shorts 
 Once the full health bar is depleted, a cutscene plays showing the weakened puppet resting for a moment, before catching Pinocchio off guard and putting him on his back. Leaping into the air, it performs a plunging spear attack against the vulnerable Pinocchio, aiming straight for his heart. However, after a cut to black, it reveals that Geppetto took the attack with his body to protect the heart containing his son's precious Ergo. With this momentary distraction, Pinocchio rams his mechanical fist through the puppet's torso and rips out its core, destroying it.
 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The First Puppet Trophy.png
+|The First Puppet
+|Kill the Nameless Puppet
+|30G
+|Silver
+|-
 
     1. Gallery
-
-Nameless Puppet 1.jpeg
-Nameless Puppet 2.jpeg
-Nameless Puppet 3.jpeg
-Nameless Puppet 4.jpeg
-Nameless Puppet 5.jpeg
-Nameless Puppet Concept Art (1).jpg
-Nameless Puppet Concept Art (3).jpg
-Nameless Puppet Concept Art (2).jpg

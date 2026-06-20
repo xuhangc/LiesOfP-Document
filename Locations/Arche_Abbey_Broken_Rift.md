@@ -1,11 +1,16 @@
 # Arche Abbey Broken Rift
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Arche Abbey OuterwallArche Abbey Prayer Room
-    -Arche Abbey Outer Wall** is a location in *Lies of*  
+| Property | Value |
+|----------|-------|
+| Image | Arche Abbey Broken Rift.jpeg |
+| Transitions | Arche Abbey Outerwall
+Arche Abbey Prayer Room |
+
+**Arche Abbey Outer Wall** is a location in *Lies of*  
 
     1. Walkthrough
     1. Characters

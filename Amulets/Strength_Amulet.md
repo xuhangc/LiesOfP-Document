@@ -1,12 +1,20 @@
 # Strength Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 1.72.4 (+1)3.4 (+2)
-- **effect_buff**: Motivity +4 (Standard)Motivity +6 (+1)Motivity +9 (+2)
+| Property | Value |
+|----------|-------|
+| Image | Strength Amulet.png |
+| Category | Amulets |
+| Weight | 1.7
+2.4 (+1)
+3.4 (+2) |
+| Effect buff | Motivity +4 (Standard)
+Motivity +6 (+1)
+Motivity +9 (+2) |
+
 The **Strength Amulet** is an amulet in *Lies of P*. Once equipped, it increases Motivity.
 
     1. Location
@@ -19,4 +27,4 @@ The **Strength Amulet +2** is located in Arche Abbey Outer Wall in New Game ++. 
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--Overwhelming strength is dominant in combat. The memories of Victor, the man who stood at the pinnacle of all life, were worth imprinting on an amulet.*
+*Overwhelming strength is dominant in combat. The memories of Victor, the man who stood at the pinnacle of all life, were worth imprinting on an amulet.*

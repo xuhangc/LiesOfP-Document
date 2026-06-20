@@ -1,20 +1,22 @@
 # Elysion Boulevard Entrance
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
--Elysion Boulevard Entrance** is a location in Lies of P. 
+| Property | Value |
+|----------|-------|
+| Image | Elysion Boulevard Entrance.png |
+
+**Elysion Boulevard Entrance** is a location in Lies of P. 
 
     1. Walkthrough
 
     1. Points of Interest
--Stargazer 
+- Stargazer 
 
     1. Items
 
-
     1. Navigation 
-
 
 ru:Бульвар Элизион

@@ -1,17 +1,21 @@
 # Frayed Notebook
 
-**Category**: Items
+**Categories:** Books, Collectibles, Items
 
----
+## Properties
 
-- **category**: Books
-    -Frayed Notebook** is a book in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Image | Frayed Notebook.png |
+| Category | Books |
+
+**Frayed Notebook** is a book in *Lies of P*.
 
     1. Location
 The book is located in the Barren Swamp Nest. From the Stargazer, enter the cave and keep walking until coming upon a ladder. Climb down it and walk forward to find a green door. Enter it and climb the ladder at the end of the hall. Once at the top, instead of proceeding to Krat Central Station Platform, turn around and walk onto a wooden platform to find the book.
 
     1. Transcript
--It's a worn-out journal with blood stains. Golden wings are drawn on the cover.*
+*It's a worn-out journal with blood stains. Golden wings are drawn on the cover.*
 
 ''I do not regret destroying the Saintess Statue.
 I had to stop it from being used for humans,

@@ -1,17 +1,21 @@
 # Lorenzini Venigni
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Lorenzini Venigni
-- **location**: *Venigni Works Control Room
--Hotel Krat
-- **gender**: Male
-- **family**: Pulcinella (Guardian)
-- **status**: Determinate
-- **actor**: Shai Matheson
-    -Lorenzini Venigni** is a character in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Full name | Lorenzini Venigni |
+| Image | Venigni.jpeg |
+| Location | *Venigni Works Control Room
+*Hotel Krat |
+| Gender | Male |
+| Family | Pulcinella (Guardian) |
+| Status | Determinate |
+| Actor | Shai Matheson |
+
+**Lorenzini Venigni** is a character in *Lies of P*. 
 
     1. History
       1. Background
@@ -43,33 +47,29 @@ Proceed to the Center of Venigni Works and defeat King's Flame, Fuoco. Afterward
 Venigni will later give the player the Ergo Wavelength Decoder and work with them to uncovered the true cause of the Puppet Frenzy. After obtaining a Cryptic Vessel, the player can bring them back to Venigni to decrypt them.
 
     1. Trivia
--Venigni might be a nod to Italian actor Roberto Benigni, who played Pinocchio in the 2001 movie adaptation directed by himself, and Geppetto in the 2019 directed by Matteo Garrone.
--His name "Lorenzini" is presumably a reference to the villain of the 1996 film, *The Adventures of Pinocchio*. Lorenzini is portrayed as a amalgamation to Mangiafuoco, the Coachman and the Terrible Dogfish.
-    -"Lorenzini" could also refer to Carlo Collodi's true family name.
--Venigni is quite similar to Bruce Wayne, the identity of Batman within DC Comics. Like Bruce Wayne he loses his parents at an early age, inherits everything, with their death remaining unsolved despite his own best efforts. He's also regarded as the 'Prince of Krat' for being its richest and most eligible bachelor, is accompanied by only a butler, owns a company that brought Krat wealth by inventing and selling hi-tech products, in this case being puppets, then uses that wealth to try and prevent the tragedy that occurred to him occurring again. However, he lacks any of Batman's traits, instead being exclusively like his alter ego.
-    -Furthermore Arlecchino's obsessive use of riddles is similar towards The Riddler, a Batman villain. However, the Riddler is never associated with the death of the Waynes.
--In addition to these similarities, Venigni also shares notable traits with Tony Stark from Marvel Comics and the MCU. Unlike Bruce Wayne, who adopts a shallow public persona as a cover, Venigni openly celebrates himself for his technical brilliance and inventions. He commands attention with his boldness, charm, and flamboyant aesthetic. Vegnini's signature red coat and glasses may be a nod to Tony Stark's signature bright red Iron Man suits and sunglasses. Venigni’s story echoes Stark’s, as his own inventions contribute to the catastrophe he seeks to prevent, similar to Stark’s role in the creation of Ultron. His reliance on a loyal assistant likewise mirrors Stark’s relationship with JARVIS, an AI modeled after the Stark family butler, with both figures serving as stabilizing, quasi-familial presences following the unresolved, traumatic loss of their parents. 
-    -Like Tony Stark's relationship to Peter Parker in the MCU film *Spiderman: Homecoming*, Venigni serves as genius engineer and collaborator to personally craft and refine P’s Legion Arms. 
+- Venigni might be a nod to Italian actor Roberto Benigni, who played Pinocchio in the 2001 movie adaptation directed by himself, and Geppetto in the 2019 directed by Matteo Garrone.
+- His name "Lorenzini" is presumably a reference to the villain of the 1996 film, *The Adventures of Pinocchio*. Lorenzini is portrayed as a amalgamation to Mangiafuoco, the Coachman and the Terrible Dogfish.
+    - "Lorenzini" could also refer to Carlo Collodi's true family name.
+- Venigni is quite similar to Bruce Wayne, the identity of Batman within DC Comics. Like Bruce Wayne he loses his parents at an early age, inherits everything, with their death remaining unsolved despite his own best efforts. He's also regarded as the 'Prince of Krat' for being its richest and most eligible bachelor, is accompanied by only a butler, owns a company that brought Krat wealth by inventing and selling hi-tech products, in this case being puppets, then uses that wealth to try and prevent the tragedy that occurred to him occurring again. However, he lacks any of Batman's traits, instead being exclusively like his alter ego.
+    - Furthermore Arlecchino's obsessive use of riddles is similar towards The Riddler, a Batman villain. However, the Riddler is never associated with the death of the Waynes.
+- In addition to these similarities, Venigni also shares notable traits with Tony Stark from Marvel Comics and the MCU. Unlike Bruce Wayne, who adopts a shallow public persona as a cover, Venigni openly celebrates himself for his technical brilliance and inventions. He commands attention with his boldness, charm, and flamboyant aesthetic. Vegnini's signature red coat and glasses may be a nod to Tony Stark's signature bright red Iron Man suits and sunglasses. Venigni’s story echoes Stark’s, as his own inventions contribute to the catastrophe he seeks to prevent, similar to Stark’s role in the creation of Ultron. His reliance on a loyal assistant likewise mirrors Stark’s relationship with JARVIS, an AI modeled after the Stark family butler, with both figures serving as stabilizing, quasi-familial presences following the unresolved, traumatic loss of their parents. 
+    - Like Tony Stark's relationship to Peter Parker in the MCU film *Spiderman: Homecoming*, Venigni serves as genius engineer and collaborator to personally craft and refine P’s Legion Arms. 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The Story of the Prince Trophy.png
+|The Story of the Prince
+|Find out about the last story of Venigni
+|15G
+|Bronze
+|-
 
     1. Gallery
 
-LOP-32.jpg
-Venigni Concept Art (1).jpg
-Venigni Concept Art (2).jpg
-Venigni Concept Art (3).jpg
-Venigni Concept Art (4).jpg
-Venigni Concept Art (5).jpg
-Venigni Concept Art (6).jpg
-Venigni Clothes (1).jpg
-Venigni Clothes (2).jpg
-Venigni Clothes (3).jpg
-Venigni Clothes (4).jpg
-Pulcinella & Venigni.webp
-
-
     1. References
-
 
 ru:Вениньи

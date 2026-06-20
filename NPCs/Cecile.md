@@ -1,17 +1,24 @@
 # Cecile
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Cecile
-- **location**: St. Frangelico Cathedral Library
-- **items**: Archbishop's Holy Mark
-- **gender**: Female
-- **status**: Determinate
-- **actor**: Charlie Cameron
+| Property | Value |
+|----------|-------|
+| Full name | Cecile |
+| Image | File:Cecile.jpeg |
+| Location | St. Frangelico Cathedral Library |
+| Items | Archbishop's Holy Mark |
+| Gender | Female |
+| Status | Determinate |
+| Actor | Charlie Cameron |
 
-    -Cecile** (or Sister Cecile) is a character in *Lies of P*. She's a nun and can be found in the St. Frangelico Cathedral Library near the Stargazer.
+## In-Game Description
+
+*Where are my manners? I'm Cecile, and I serve the archbishop. I'm the only one left.|Cecile*
+
+**Cecile** (or Sister Cecile) is a character in *Lies of P*. She's a nun and can be found in the St. Frangelico Cathedral Library near the Stargazer.
 
     1. Background
 
@@ -24,11 +31,6 @@ If Cecile is not given the Archbishop's Holy Mark before Andreus is defeated, sh
 
     1. Gallery
 
-Cecile Concept Art.jpg
-Cecile Close Up.jpg
-
-
     1. References
-
 
 ru:Сесилия

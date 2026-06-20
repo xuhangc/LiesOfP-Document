@@ -1,20 +1,24 @@
 # Red Fox
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Mini-Bosses, Optional Bosses
 
----
+## Properties
 
-- **full name**: Red Fox
-- **location**: - Workshop Union Culvert
-- Malum District
-- Grand Exhibition Conference Room
-- Arche Abbey Upper Part - Internal Bridge
-- **items**: Red Fox's Mask
-- **gender**: Female
-- **family**: Black Cat (brother)
-- **status**: Determinate
-- **actor**: Chloe Claudel
-    -Red Fox**, real name **Claudia Volfe**, is a character and optional mini-boss in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Full name | Red Fox |
+| Image | File:Red Fox.png |
+| Location | * Workshop Union Culvert
+* Malum District
+* Grand Exhibition Conference Room
+* Arche Abbey Upper Part - Internal Bridge |
+| Items | Red Fox's Mask |
+| Gender | Female |
+| Family | Black Cat (brother) |
+| Status | Determinate |
+| Actor | Chloe Claudel |
+
+**Red Fox**, real name **Claudia Volfe**, is a character and optional mini-boss in *Lies of P*.
 
 She and her brother Black Cat are first met in Workshop Union Culvert near the Stargazer, sporadically re-appearing together in various locations until their final, separate appearances, both of which happen on the Isle of Alchemists; Red Fox's happens after her brother's, in the Arche Abbey Upper Part - Internal Bridge, where she can either remain friendly or become a mini-boss based on the player's actions through she and Black Cat's storyline.
 
@@ -44,8 +48,8 @@ The final encounter with Red Fox is on the Isle of the Alchemists, where she bar
 - If Black Cat was given Gold Coin Fruit and spared, the player will have the option to talk with her. She will also request Gold Coin Fruit in order to avoid fighting her. Like her brother, refusing will lead to a fight, but giving her Fruit will skip the fight entirely. 
 
     1. Trivia
--The Red Fox's Hunting Apparel is reminiscent of clothes worn for fox-hunting, with the addition of ruffles.
--The last name 'Volfe' is likely a reference to the Italian word for 'fox' - volpe.
+- The Red Fox's Hunting Apparel is reminiscent of clothes worn for fox-hunting, with the addition of ruffles.
+- The last name 'Volfe' is likely a reference to the Italian word for 'fox' - volpe.
 
       1. Parrallels to *The Adventures of Pinocchio*
 In Carlo Collodi's *The Adventures of Pinocchio*, on which *Lies of P* is based, a male Fox is similarly part of a duo with a male Cat. In the book, the duo tricks Pinocchio, as Red Fox and Black Cat deceive him in the game by feigning being allies before attacking Hotel Krat. Both storylines also involve golden fruit, as in the novel, the duo convinces Pinocchio to plant his golden coins in the ground so that they will blossom into golden coin trees, allowing them to later return and steal the gold coins; in *Lies of P*, Gold Coin Fruits from an actual golden tree are again provided to them by Pinocchio.
@@ -56,12 +60,4 @@ In the novel, the Fox is clearly the smarter member of the duo, as he always spe
 
     1. Gallery
 
-Red Fox.jpeg
-Red Fox & Black Cat Coin Tree.jpg
-Red Fox Black Cat Concept Art.jpg
-
-
     1. References
-
-
-.

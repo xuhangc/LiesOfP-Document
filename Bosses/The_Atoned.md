@@ -1,14 +1,21 @@
 # The Atoned
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Mini-Bosses, Optional Bosses, Stubs
 
----
+## Properties
 
-- **location**: Moonlight Town
-- **items**: *Cable Railway Key
--The Atoned's Mask
+| Property | Value |
+|----------|-------|
+| Image | The Atoned.jpeg |
+| Location | Moonlight Town |
+| Items | *Cable Railway Key
+*The Atoned's Mask |
 
-    -The Atoned** is an optional mini-boss in *Lies of P*. She is located in front of the Cable Railway at the end of Moonlight Town.
+## In-Game Description
+
+*If you're determined to pass, you must prove your identity. Who are you? Are you... a Stalker?|The Atoned*
+
+**The Atoned** is an optional mini-boss in *Lies of P*. She is located in front of the Cable Railway at the end of Moonlight Town.
 
     1. Background
 
@@ -19,13 +26,9 @@ Upon speaking with her, she will ask the player if they are a Stalker. The playe
 If the player performs a Legion Arm ability after the lie, she will recognize them as a puppet and begin the encounter. Alternatively, if the player returns to her after taking the cable car up to the St. Frangelico Cathedral, she will become hostile, chastising herself for being tricked by a Puppet.
 
     1. Trivia
--She is partially based on Melampo, a dog within the book who guarded a Farmer's chickens from thieving Weasels, which Pinocchio takes the place of after being made to by the Farmer.
-    -Both the Atoned and Melampo failed to protect the people they were supposed to be guarding; in The Atoned's case she feels guilt, in Melampo's, he was bribed by the Weasels and later died.
--She wields the Exploding Pickaxe.
--She is voiced by Sian Thomas.
+- She is partially based on Melampo, a dog within the book who guarded a Farmer's chickens from thieving Weasels, which Pinocchio takes the place of after being made to by the Farmer.
+    - Both the Atoned and Melampo failed to protect the people they were supposed to be guarding; in The Atoned's case she feels guilt, in Melampo's, he was bribed by the Weasels and later died.
+- She wields the Exploding Pickaxe.
+- She is voiced by Sian Thomas.
 
     1. Gallery
-
-The Atoned 1.jpeg
-The Atoned 2.jpeg
-Stalker Atoned Owl Weasel Concept Art.jpg

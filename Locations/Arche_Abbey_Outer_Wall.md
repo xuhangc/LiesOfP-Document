@@ -1,14 +1,18 @@
 # Arche Abbey Outer Wall
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Arche Abbey EntranceArche Abbey Broken Rift
-    -Arche Abbey Outer Wall** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Arche Abbey Outer Wall.jpeg |
+| Transitions | Arche Abbey Entrance
+Arche Abbey Broken Rift |
+
+**Arche Abbey Outer Wall** is a location in *Lies of P*. 
 
     1. Walkthrough
-
 
     1. Characters
 

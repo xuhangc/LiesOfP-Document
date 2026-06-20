@@ -1,12 +1,17 @@
 # Recharged Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 2.9 (Standard)4.1 (+1)
-- **effect_buff**: Restores HP continuously
+| Property | Value |
+|----------|-------|
+| Image | Recharged Amulet.png |
+| Category | Amulets |
+| Weight | 2.9 (Standard)
+4.1 (+1) |
+| Effect buff | Restores HP continuously |
+
 The **Recharged Amulet** is an amulet in *Lies of P*. Once equipped, it will continuously restore a small amount of health.
 
     1. Location
@@ -17,4 +22,4 @@ The **Recharged Amulet +1** is located in Lorenzini Arcade in New Game Plus. Fro
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--This amulet was able to repurify Pulse Cells and increase recovery and was considered an innovation even in the Workshop. There were soon many derivatives of this amulet.*
+*This amulet was able to repurify Pulse Cells and increase recovery and was considered an innovation even in the Workshop. There were soon many derivatives of this amulet.*

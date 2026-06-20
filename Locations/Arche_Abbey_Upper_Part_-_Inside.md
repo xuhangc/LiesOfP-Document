@@ -1,17 +1,21 @@
 # Arche Abbey Upper Part - Inside
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Ascension BridgeArche Abbey Upper Part - Internal Bridge
-    -Arche Abbey Upper Part - Inside** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Arche Abbey Upper Part - Inside.jpeg |
+| Transitions | Ascension Bridge
+Arche Abbey Upper Part - Internal Bridge |
+
+**Arche Abbey Upper Part - Inside** is a location in *Lies of P*. 
 
     1. Walkthrough
 
-
     1. Characters
--Sophia
+- Sophia
 
     1. Enemies
 

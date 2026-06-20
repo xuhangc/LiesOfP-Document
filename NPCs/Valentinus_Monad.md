@@ -1,14 +1,20 @@
 # Valentinus Monad
 
-**Category**: NPCs
+**Categories:** Characters
 
----
+## Properties
 
-- **full name**: Valentinus Monad
-- **gender**: Male
-- **family**: Isabelle Monad (wife)Sophia Monad (daughter)Lea Monad (adoptive-daughter)
-- **status**: Deceased
-    -Valentinus Monad** is a character mentioned in *Lies of P*. He is the former leader of the Alchemists and the father of Sophia Monad and Lea Monad.
+| Property | Value |
+|----------|-------|
+| Full name | Valentinus Monad |
+| Image | Valentinus Portrait.jpeg |
+| Gender | Male |
+| Family | Isabelle Monad (wife)
+Sophia Monad (daughter)
+Lea Monad (adoptive-daughter) |
+| Status | Deceased |
+
+**Valentinus Monad** is a character mentioned in *Lies of P*. He is the former leader of the Alchemists and the father of Sophia Monad and Lea Monad.
 
     1. History
 Valentinus Monad was born into one of Krat’s most distinguished families. Together with his wife, Isabelle Monad, he established the Monad Charity House on the outskirts of the city. Originally a modest shelter, the home grew into a nurturing haven where children were taught music, reading, and compassion. Its guiding principle—“Let the child become, not be remade”—reflected the couple’s deep belief in personal growth over forced transformation.
@@ -24,8 +30,5 @@ Private writings recovered from his study reveal his condemnation of the Alchemi
 Valentinus met his end during the Rose Estate Incident, where a violent outbreak of the Petrification Disease and the slaughter carried out by the puppet Arlecchino left the estate in ruin.
 
     1. Gallery
-
-Valentinus.jpeg
-
 
 ru:Валентин Монад

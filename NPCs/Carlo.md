@@ -1,22 +1,28 @@
 # Carlo
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Carlo Geppetto
-- **gender**: Male
-- **family**: Geppetto (Biological father)
+| Property | Value |
+|----------|-------|
+| Image | Carlo Portrait Close-Up.png |
+| Full name | Carlo Geppetto |
+| Gender | Male |
+| Family | Geppetto (Biological father)
 Camille (Biological mother) 
-Lea Monad (Mentor) 
-Romeo (Childhood best friend) 
-Rosaura (Childhood best friend)
-- **status**: Deceased
-Reincarnated
-- **name**: Carlo Geppetto
-- **actor**: Joe Pitts
 
-    -Carlo**, also known as the "the boy" and "Geppetto's real son", is a posthumous character in *Lies of P*. He was Giuseppe Geppetto's only son who was mysteriously murdered a few years before the events of the game and the reason for the creation of the near identical puppet "P" or Pinocchio.
+Lea Monad (Mentor) 
+
+Romeo (Childhood best friend) 
+
+Rosaura (Childhood best friend) |
+| Status | Deceased
+Reincarnated |
+| Name | Carlo Geppetto |
+| Actor | Joe Pitts |
+
+**Carlo**, also known as the "the boy" and "Geppetto's real son", is a posthumous character in *Lies of P*. He was Giuseppe Geppetto's only son who was mysteriously murdered a few years before the events of the game and the reason for the creation of the near identical puppet "P" or Pinocchio.
 
     1. History
       1. Background
@@ -39,27 +45,15 @@ Following the defeat of Simon Manus, Awakened God, if P allows Geppetto to take 
 If P refuses to give up the P-Organ, Geppetto unleashes the Nameless Puppet on P. As the Nameless Puppet lunges to destroy P's heart, Geppetto, fearing for the P-Organ and Carlo's Ergo, steps in the way, taking the fatal blow in P's place. This allows P the opportunity to destroy what remains of Carlo's heart that resides in Nameless Puppet. As Geppetto dies, if P gained enough Humanity and helped Sophia, Geppetto notices P shedding tears over him. The inventor and former Alchemist finally realizes that P is more than just a puppet and has become human through his experiences: thus proving Geppetto wrong.
 
     1. Trivia
--His name is a reference of the original author of the book, Carlo Collodi.
--The name was also used in Guillermo del Toro's depiction of Pinocchio.
+- His name is a reference of the original author of the book, Carlo Collodi.
+- The name was also used in Guillermo del Toro's depiction of Pinocchio.
 
--If players choose to give Geppetto P's heart and resurrect Carlo, they will take control of him for the rest of the game. Carlo plays identical to P and also has access to a Legion Arm. However, the Legion Arm stops twitching when playing as Carlo. The survivors at Hotel Krat are also converted into obedient puppets who repeat the phrase "Your wish is my command Sir Carlo, what would you like to do?".
--Despite becoming human again, Carlo presumably still acts as a puppet due to his unwillingness to disobey Geppetto's order of killing the survivors at the hotel. This could be due to the puppet parts incorporated into the Nameless Puppet, possibly making Carlo a kind of cyborg.
--Carlo and P share nearly identical physical features, with the sole distinction being that P boasts freckles and blue eyes, whereas Carlo lacks freckles and possesses brown eyes.
+- If players choose to give Geppetto P's heart and resurrect Carlo, they will take control of him for the rest of the game. Carlo plays identical to P and also has access to a Legion Arm. However, the Legion Arm stops twitching when playing as Carlo. The survivors at Hotel Krat are also converted into obedient puppets who repeat the phrase "Your wish is my command Sir Carlo, what would you like to do?".
+- Despite becoming human again, Carlo presumably still acts as a puppet due to his unwillingness to disobey Geppetto's order of killing the survivors at the hotel. This could be due to the puppet parts incorporated into the Nameless Puppet, possibly making Carlo a kind of cyborg.
+- Carlo and P share nearly identical physical features, with the sole distinction being that P boasts freckles and blue eyes, whereas Carlo lacks freckles and possesses brown eyes.
 
     1. Gallery
 
-File:Carlo & Romeo Dreams.jpg
-File:Portrait of a Boy.png
-File:Carlo Portrait Close-Up.png
-File:Carlo.jpeg
-File:Overture Leo Romeo Carlo Photo.jpg
-File:Rosaura & Carlo Drawing.jpg
-File:Memory Of Halcyon Days.jpg
-File:Carlo DLC Locket Photo.png|Zoomed in photo of Carlo in the locket belonging to Romeo
-File:Carlo Lea and Romeo Photo.png|High resolution image of Carlo, Lea, and Romeo playing instruments together.
-
-
     1. References
-
 
 ru:Карло

@@ -1,22 +1,30 @@
 # Alidoro
 
-**Category**: NPCs
+**Categories:** Characters, Merchants
 
----
+## Properties
 
--This article is about the first Alidoro encountered in *Lies of P''. For the other characters who use the monicker, see Rookie Explorer Hugo and The Tracker.
-- **full name**: Alidoro
-- **location**: -St. Frangelico Cathedral Library
--Archbishop's Altar (optional)
--Workshop Union Entrance (optional)
--Hotel Krat
--Barren Swamp Entrance
--Relic of Trismegistus Combat Field
-- **gender**: Male
-- **role**: Merchant
-- **actor**: Henry Lloyd-Hughes
+| Property | Value |
+|----------|-------|
+| Full name | Alidoro |
+| Image | File:Alidoro.jpeg |
+| Location | *St. Frangelico Cathedral Library
+*Archbishop's Altar (optional)
+*Workshop Union Entrance (optional)
+*Hotel Krat
+*Barren Swamp Entrance
+*Relic of Trismegistus Combat Field |
+| Gender | Male |
+| Role | Merchant |
+| Actor | Henry Lloyd-Hughes |
 
-    -Alidoro the Hound**, formerly known as **Parrot**, is a character in *Lies of P*. He is a merchant who sells special weapons and Amulets in exchange for boss Ergo; each instance of boss Ergo is the sole item that can be used to acquire either one associated unique weapon or one associated amulet, meaning players can only obtain one of the two for each playthrough.
+## In-Game Description
+
+*I'm Alidoro the Hound, treasure hunter extraordinaire! Yes, yes, it's a nickname. I ditched my real name in the past.|Alidoro*
+
+*This article is about the first Alidoro encountered in *Lies of P''. For the other characters who use the monicker, see Rookie Explorer Hugo and The Tracker.
+
+**Alidoro the Hound**, formerly known as **Parrot**, is a character in *Lies of P*. He is a merchant who sells special weapons and Amulets in exchange for boss Ergo; each instance of boss Ergo is the sole item that can be used to acquire either one associated unique weapon or one associated amulet, meaning players can only obtain one of the two for each playthrough.
 
 He is initially found outside the St. Frangelico Cathedral Library, but later relocates in Hotel Krat, and, eventually, to his final location in Relic of Trismegistus Combat Field. He can be killed in this final location, in which case Rookie Explorer Hugo will move to Krat Hotel as both a merchant and, eventually, as the new Alidoro.
 
@@ -53,7 +61,77 @@ Following the defeat of the Corrupted Parade Master, it is revealed that Alidoro
 If Alidoro dies, Rookie Explorer Hugo will take his place at the hotel and sell his items. If Alidoro is spared, he will remain at the Relic of Trismegistus Combat Field.
 
     1. Inventory
-
+|-
+|100px
+Seven-Coil Spring Sword
+1x Parade Leader's Ergo
+|125px
+Dancing One's Amulet
+1x Parade Leader's Ergo
+|-
+|100px
+Etiquette
+1xBroken Hero's Ergo
+|100px
+Extreme Modification Amulet
+1x Broken Hero's Ergo
+|-
+|100px
+Holy Sword of the Ark
+1x King's Flame Ergo
+|100px
+Conquering Amulet
+1x King's Flame Ergo
+|-
+|100px
+Trident of the Covenant
+1x Twisted Angel's Ergo
+|100px
+Nameless One's Amulet
+1x Twisted Angel's Ergo
+|-
+|100px
+Puppet Ripper
+1x Burnt-White King's Ergo
+|100px
+Triumvirate Amulet
+1x Burnt-White King's Ergo
+|-
+|100px
+Frozen Feast
+1x Reborn Champion's Ergo
+|100px
+Arm of God Amulet
+1x Reborn Champion's Ergo
+|-
+|100px
+Two Dragons Sword
+1x Puppet-Devouring Green Hunter's Ergo
+|100px
+Ghost Walk Amulet
+1x Puppet-Devouring Green Hunter's Ergo
+|-
+|100px
+Uroboro's Eye
+1x Sad Zealot's Ergo
+|100px
+Impregnable Fortress Amulet
+1x Sad Zealot's Ergo
+|-
+|100px
+Noblesse Oblige
+1x Fallen One's Ergo
+|100px
+Awakened God's Amulet
+1x Fallen One's Ergo
+|-
+|100px
+Proof of Humanity
+1x Nameless Puppet's Ergo
+|100px
+Piercing Hatred Amulet
+1x Nameless Puppet's Ergo
+|-
 
     1. Trivia
       1. Parrallels to *The Adventures of Pinocchio*
@@ -62,8 +140,5 @@ In Carlo Collodi's *The Adventures of Pinocchio*, on which *Lies of P* is based,
 The character of "Parrot", the impostor impersonating the true Alidoro, also has an equivalent in the book, who too is tangently involved with the Fox and the Cat; in the novel, the unnamed parrot mocks Pinnochio for having believed the lies of the Fox and the Cat, the same way that "Parrot", having deceived Pinocchio and assisted in Red Fox and Black Cat's attack on Hotel Krat, mocks him in the Relic of Trismegistus Combat Field, wrongly believing that as a Puppet Pinnochio cannot hurt him.
 
     1. Gallery
-
-Alidoro Concept Art.jpg
-
 
 ru:Алидоро

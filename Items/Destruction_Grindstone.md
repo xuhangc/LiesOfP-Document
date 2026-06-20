@@ -1,17 +1,21 @@
 # Destruction Grindstone
 
-**Category**: Items
+**Categories:** Functional Items, Grindstones, Items
 
----
+## Properties
 
-- **category**: Grindstones
-- **target**: Temporarily increases weapon Stagger ATK
+| Property | Value |
+|----------|-------|
+| Image | Destruction Grindstone.png |
+| Category | Grindstones |
+| Target | Temporarily increases weapon Stagger ATK |
+
 The **Destruction Grindstone** is a Grindstone in *Lies of P*.
 
     1. Overview
 The Destruction Grindstone temporarily increases the player's weapon stagger attack. It is available for purchase from Pulcinella for 1000  after giving him at least two Venigni Collections.
 
     1. Description
--A Special Grindstone that can be equipped to a Grinder. It can be triggered by using the Grinder when guarding. Because it is fragile, it cannot be used often.*
+*A Special Grindstone that can be equipped to a Grinder. It can be triggered by using the Grinder when guarding. Because it is fragile, it cannot be used often.*
 
--Special Grindstones were made to respond quickly in battle. These grindstones were made to respond quickly in battle. These grindstones made from artificial gems sharpen weapons and temporarily imbue them with special abilities.*
+*Special Grindstones were made to respond quickly in battle. These grindstones were made to respond quickly in battle. These grindstones made from artificial gems sharpen weapons and temporarily imbue them with special abilities.*

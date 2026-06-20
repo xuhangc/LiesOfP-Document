@@ -1,21 +1,28 @@
 # Black Cat
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Mini-Bosses, Optional Bosses
 
----
+## Properties
 
-- **full name**: Black Cat
-- **location**: - Workshop Union Culvert
-- Malum District
-- Grand Exhibition Conference Room
-- Arche Abbey Outer Wall
-- **items**: Black Cat's Mask
-- **gender**: Male
-- **family**: Red Fox (sister)
-- **status**: Determinate
-- **actor**: Islam Bouakkaz
+| Property | Value |
+|----------|-------|
+| Full name | Black Cat |
+| Image | File:Black Cat.png |
+| Location | * Workshop Union Culvert
+* Malum District
+* Grand Exhibition Conference Room
+* Arche Abbey Outer Wall |
+| Items | Black Cat's Mask |
+| Gender | Male |
+| Family | Red Fox (sister) |
+| Status | Determinate |
+| Actor | Islam Bouakkaz |
 
-    -Black Cat**, real name **Lucio**, is a character and optional mini-boss in *Lies of P*.
+## In-Game Description
+
+*You made it all the way here unbothered by ruffians. You've got talent! I've never seen you before, but who cares?|Black Cat*
+
+**Black Cat**, real name **Lucio**, is a character and optional mini-boss in *Lies of P*.
 
 He and his sister Red Fox are first met in Workshop Union Culvert near the Stargazer, sporadically re-appearing together in various locations until their final, separate appearances, both of which happen on the Isle of Alchemists; Black Cat's happens before his sister's at the Arche Abbey Outer Wall, and he can either remain friendly or become a mini-boss based on the player's actions through he and Red Fox's storyline.
 
@@ -48,8 +55,8 @@ The final encounter with Black Cat is on the Isle of the Alchemists, where he ba
 Black Cat fights with a City Longspear.
 
     1. Trivia
--Black Cat's name is only mentioned in the game by Red Fox when she defeats the player. IMDB and the endgame cast list credits Islam Bouakkaz as voicing "Lucio the Cat". Although Red Fox's real last name is "Volpe", it is unlikely that Black Cat shares this last names as he poses as a, unrecognized bastard of the family and is, in fact, not actually her brother. It is possible that the Lucio name is also a fabrication.
--It is implied that Black Cat is not a strong fighter, as he says, "Fighting wears me out. Let's just get this over with." during his boss fight.
+- Black Cat's name is only mentioned in the game by Red Fox when she defeats the player. IMDB and the endgame cast list credits Islam Bouakkaz as voicing "Lucio the Cat". Although Red Fox's real last name is "Volpe", it is unlikely that Black Cat shares this last names as he poses as a, unrecognized bastard of the family and is, in fact, not actually her brother. It is possible that the Lucio name is also a fabrication.
+- It is implied that Black Cat is not a strong fighter, as he says, "Fighting wears me out. Let's just get this over with." during his boss fight.
 
       1. Parrallels to *The Adventures of Pinocchio*
 In Carlo Collodi's *The Adventures of Pinocchio*, on which *Lies of P* is based, a Cat is similarly part of a duo with a Fox, although both Cat and Fox are male in the book. In the book, the duo tricks Pinocchio, as Red Fox and Black Cat deceive him in the game by feigning being allies before attacking Hotel Krat. Both storylines also involve golden fruit, as in the novel, the duo convinces Pinocchio to plant his golden coins in the ground so that they will blossom into golden coin trees, allowing them to later return and steal the gold coins; in *Lies of P*, Gold Coin Fruits from an actual golden tree are again provided to them by Pinocchio.
@@ -61,8 +68,5 @@ In the novel, the Fox is clearly the smarter member of the duo, as he always spe
 The City Longspear wielded by Black Cat features the same sign as the version the player can obtain, similarly reading "Toyland" in reference to the Land of Toys in the novel.
 
     1. Gallery
-
-Red Fox Black Cat Concept Art.jpg
-
 
     1. References

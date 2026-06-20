@@ -1,13 +1,20 @@
 # White Lady
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Mini-Bosses, Optional Bosses
 
----
+## Properties
 
-- **location**: Rosa Isabelle Street
-- **items**: *The White Lady's Locket
--The White Lady's Mask
-- **family**: Adelina Corday
+| Property | Value |
+|----------|-------|
+| Image | White Lady.jpeg |
+| Location | Rosa Isabelle Street |
+| Items | *The White Lady's Locket
+*The White Lady's Mask |
+| Family | Adelina Corday |
+
+## In-Game Description
+
+*I dedicate this performance to my sister, Adelina!|White Lady*
 
 The **White Lady**, real name **Patricia Corday**, is a mandatory mini-boss in *Lies of P*. She is located at the stage on Rosa Isabelle Street.
 
@@ -28,7 +35,22 @@ The fight consists of thrusting attacks and the boss can be easily dispatched by
 A full walkthrough of the boss fight can be found here.
 
     1. Quotes
-
+|-
+|Notices the player:
+- What a beautiful puppet you are!
+- I can hear your springs even if you try to hide them. Musicians have keen ears, you know.
+- Would you like to sing for me like your friends? I have a feeling the sound of your cries will be especially sweet.
+- Let's have an encore performance of pain. For the Red Actress, Adelina Corday.
+|-
+|During the battle:
+- I dedicate this performance to my sister, Adelina!
+- Scream a requiem for me, if you would.
+- You stole my sister from me. Rotten puppets...
+When killing a player:
+- How much blood does it take to wash away sadness?
+|-
+|After defeat:
+- Same red attire as yours, sister... As promised, we always match.
 
     1. Trivia 
 - All across Rosa Isabelle Street, countless puppets are mounted on spears everywhere, alluding to her presence.
@@ -38,15 +60,5 @@ A full walkthrough of the boss fight can be found here.
 In Carlo Collodi's *The Adventures of Pinocchio*, on which *Lies of P* is based, there are two white birds who could bonsidered the White Lady's counterparts. Her mask's description refers to it as a "pigeon mask", linking her to a pigeon in the novel who gives Pinocchio a ride back to the seashore. However, the White Lady's storyline could also tie her to the novel's white blackbird: in the book, this well-meaning white bird intends to warn Pinocchio of the lies of the Fox and the Cat, but is eaten by the Cat before they can do so. In *Lies of P*, the White Lady, although having no ties to Red Fox and Black Cat besides also being a Stalker, lost her voice before she could become a famous opera singer, possibly mirroring the Blackbird's death before they could warn Pinocchio.
 
     1. Gallery
-
-White Lady 1.jpeg
-White Lady 2.jpeg
-White Lady Concept Art.jpg
-White Lady Key Art (1).jpg
-White Lady Key Art (2).jpg
-White Lady Key Art (4).jpg
-White Lady Key Art (3).jpg
-White Lady Key Art (5).jpg
-
 
     1. References

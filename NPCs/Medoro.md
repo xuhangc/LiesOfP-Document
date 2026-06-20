@@ -1,13 +1,16 @@
 # Medoro
 
-**Category**: NPCs
+**Categories:** Characters
 
----
+## Properties
 
-- **full name**: Medoro
-- **gender**: Male
-- **status**: Deceased
-    -Medoro** is a character mentioned in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Full name | Medoro |
+| Gender | Male |
+| Status | Deceased |
+
+**Medoro** is a character mentioned in *Lies of P*.
     1. History
       1. Background
 Medoro was a reporter for the Krat Times. He regularly contributed to issues of Venigni's Guide, providing insight of the various attractions around Krat. He was also good friends with Lorenzini Venigni himself as well as Sophia Monad and Alidoro. 
@@ -21,4 +24,4 @@ Medoro eventually released a special report to tease the public of his findings.
 During the Puppet Frenzy and the worsening of the Petrification Disease, Medoro fled to the Barren Swamp. Infected with the disease himself, he found the area contaminated but was helped by the Hermit who was suffering from mutations caused by the Miracle Cure. Eventually, Medoro succumbed to the Disease. In his final moments, Medoro thought about his friends and believed that someone would eventually uncover the truth.
 
     1. Trivia
--In the *Adventures of Pinocchio*. Medoro is the mice-pulled stagecoach driver who serves the Blue Fairy.
+- In the *Adventures of Pinocchio*. Medoro is the mice-pulled stagecoach driver who serves the Blue Fairy.

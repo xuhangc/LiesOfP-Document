@@ -1,8 +1,6 @@
 # Lies Of P Wiki
 
-**Category**: Misc
-
----
+**Categories:** Lies of P
 
 ----
 
@@ -12,10 +10,8 @@
 
 ----
 
-
 ----
 
 ----
-
 
 ru:

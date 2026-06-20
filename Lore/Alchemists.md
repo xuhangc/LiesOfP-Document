@@ -1,8 +1,6 @@
 # Alchemists
 
-**Category**: Lore
-
----
+**Categories:** Enemies, Lies of P, Lore
 
 The **Alchemists** are the main antagonistic faction in *Lies of P*. They are an evolutionary cult based around "ascending to a higher form" via scientific experimentation.
 
@@ -40,15 +38,3 @@ It is assumed that the Alchemists of Krat disbanded following Simon's defeat by 
 - Factory Manager's Report
 
     1. Gallery
-
-Alchemist Enemy.jpg
-Alchemist Enemy 2.jpg
-Alchemist Enemy Concept Art.jpg
-Alchemist Enemy Concept Art (1).jpg
-Alchemist Enemy Concept Art (3).jpg
-Alchemist Enemy Concept Art (2).jpg
-Alchemist Enemy Concept Art (5).jpg
-Alchemist Enemy Concept Art (4).jpg
-Alchemist Enemy Concept Art (6).jpg
-Alchemist Enemy Concept Art (7).jpg
-Alchemist Test Subject Concept Art.jpg

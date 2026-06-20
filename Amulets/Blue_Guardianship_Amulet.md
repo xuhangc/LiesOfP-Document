@@ -1,12 +1,17 @@
 # Blue Guardianship Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 1.7 (Standard)2.4 (+1)
-- **effect_buff**: Increases max amount of HP, Stamina, and Legion
+| Property | Value |
+|----------|-------|
+| Image | Blue Guardianship Amulet.png |
+| Category | Amulets |
+| Weight | 1.7 (Standard)
+2.4 (+1) |
+| Effect buff | Increases max amount of HP, Stamina, and Legion |
+
 The **Blue Guardianship Amulet** is an amulet in *Lies of P*. 
 
     1. Overview
@@ -20,7 +25,7 @@ The **Blue Guardianship Amulet +1** amulet is located in Arche Abbey Outer Wall 
 The **Blue Guardianship Amulet +2** amulet is located in St. Frangelico Cathedral Library in New Game ++. Travel through the library until reaching the second floor. Loop around to the area above the Stargazer to find the chest containing the amulet.
 
     1. Description
--An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.*
+*An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.*
 
 ''The girl from the Monad family felt the puppet's pain and it made her sad. She made a special amulet to help the dying puppet recover.
 ''

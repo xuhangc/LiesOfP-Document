@@ -1,18 +1,22 @@
 # Workshop Union Culvert
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Workshop Union EntranceVenigni Works Control Room
-    -Workshop Union Culvert** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Workshop Union Culvert.png |
+| Transitions | Workshop Union Entrance
+Venigni Works Control Room |
+
+**Workshop Union Culvert** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Points of Interest
--Stargazer
+- Stargazer
 
     1. Items
-
 
     1. Navigation

@@ -1,10 +1,14 @@
 # Slum Shack Key
 
-**Category**: Items
+**Categories:** Collectibles, Items, Keys, Stubs
 
----
+## Properties
 
-- **category**: Keys
+| Property | Value |
+|----------|-------|
+| Image | Slum Shack Key.png |
+| Category | Keys |
+
 The **Slum Shack Key** is a key in *Lies of P*. It is used to gain entry into the Slum Shack on the Path of the Pilgrim.
 
     1. Location

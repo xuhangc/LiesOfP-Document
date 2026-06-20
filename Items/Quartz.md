@@ -1,12 +1,16 @@
 # Quartz
 
-**Category**: Items
+**Categories:** Enhancement Materials, Items, Materials, Stubs
 
----
+## Properties
 
-- **category**: Materials
-- **target**: Heart-P ability activation detail
-    -Quartz** are a material in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Image | Quartz.png |
+| Category | Materials |
+| Target | Heart-P ability activation detail |
+
+**Quartz** are a material in *Lies of P*.
 
     1. Overview
 Quartz are used at the P-Organ to grant enhancements to Pinocchio. Two enhancements need to be slotted into a Heart-P to unlock its ability and grant the enhancements to the player. Once two Heart-Ps are unlocked, the player can proceed to the next phase of the P-Organ.
@@ -38,17 +42,15 @@ Quartz are obtained by defeating bosses or can be found in chests or safes that 
 - Arche Abbey Upper Part - Inside - In a chest and from an Elite puppet.
 
     1. Description
--A colorful, tiny Ergo fragment.*
+*A colorful, tiny Ergo fragment.*
 
--It activates a special ability when equipped to the P-Organ.*
+*It activates a special ability when equipped to the P-Organ.*
 
--There is a special kind of ergo with a different color and vibration.* 
+*There is a special kind of ergo with a different color and vibration.* 
 
--The workshop uses this gem to bring out puppets' different abilities.*
-
+*The workshop uses this gem to bring out puppets' different abilities.*
 
     1. Source
 - Gamer Guru, September 24, 2023
-
 
 ru:Кварц

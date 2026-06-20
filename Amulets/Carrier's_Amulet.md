@@ -1,13 +1,18 @@
 # Carrier's Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 3.3 (Standard)4.1 (+1)
-- **effect_buff**: Increases Weight Limit
-    -Carrier's Amulet** is an amulet in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Image | Carrier's Amulet.png |
+| Category | Amulets |
+| Weight | 3.3 (Standard)
+4.1 (+1) |
+| Effect buff | Increases Weight Limit |
+
+**Carrier's Amulet** is an amulet in *Lies of P*.
 
     1. Overview
 The amulet is obtained by defeating the steampunk puppet at the end of the mine before the Moonlight Town Stargazer.
@@ -19,9 +24,8 @@ The **Carrier's Amulet + 1** is located in a safe the Krat Central Station Lobby
 The Carrier’s Amulet increases weight limit by 15%. The Carrier’s Amulet + 1 increases weight limit by 30%.
 
     1. Description
--An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.*
+*An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.*
 
--The puppets walked and walked. They saved their final step for the Barren Swamp, the puppets' grave.*
-
+*The puppets walked and walked. They saved their final step for the Barren Swamp, the puppets' grave.*
 
 ru:Амулет ноши

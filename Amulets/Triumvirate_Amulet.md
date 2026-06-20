@@ -1,12 +1,16 @@
 # Triumvirate Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items, Special Amulets
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 7.8
-- **effect_buff**: All Legion Arms' ability tier +1
+| Property | Value |
+|----------|-------|
+| Image | Triumvirate Amulet.png |
+| Category | Amulets |
+| Weight | 7.8 |
+| Effect buff | All Legion Arms' ability tier +1 |
+
 The **Triumvirate Amulet** is an amulet in *Lies of P*. 
 
     1. Overview
@@ -17,4 +21,4 @@ Once equipped, it increases all Ability Scaling tiers of any equipped Legion Arm
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--They were three bodies, but their mind was one. The mind that sought revenge against the puppets by killing them the way their brother was killed.*
+*They were three bodies, but their mind was one. The mind that sought revenge against the puppets by killing them the way their brother was killed.*

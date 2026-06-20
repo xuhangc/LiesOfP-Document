@@ -1,8 +1,6 @@
 # Petrification Disease
 
-**Category**: Lore
-
----
+**Categories:** Lore, Stubs
 
 The **Petrification Disease** is a major epidemic taking place in *Lies of P*.
 
@@ -20,19 +18,11 @@ The truth about the disease however, was far more sinister than a mere infection
 Furthermore, the Alchemists under Manus’ instruction had no interest in finding a cure because the more people they could infect, the more opportunities they would have to run tests regarding Manus’ claim that it was a catalyst for humanity’s evolution.
 
     1. Known Cases
--Part of Antonia's face is covered in stone scales. She was quite weak due to her illness.
--Black Cat is revealed to have been affected by the disease due to suffering from blindness, with the request to bring him Gold Coin Fruit.
--Giangio claims he has the disease but show no visible symptoms other than coughing, however when he tried to pick fruit from the Gold Coin Tree, it burns his hands.
--The Legendary Stalker Lea Florence Monad was infected with the disease with her having very pale skin, tired eyes and small scales across her face.
+- Part of Antonia's face is covered in stone scales. She was quite weak due to her illness.
+- Black Cat is revealed to have been affected by the disease due to suffering from blindness, with the request to bring him Gold Coin Fruit.
+- Giangio claims he has the disease but show no visible symptoms other than coughing, however when he tried to pick fruit from the Gold Coin Tree, it burns his hands.
+- The Legendary Stalker Lea Florence Monad was infected with the disease with her having very pale skin, tired eyes and small scales across her face.
 
     1. Gallery
-
-Petrification Disease Concept (1).jpg
-Petrification Disease Concept (4).jpg
-Petrification Disease Concept (2).jpg
-Petrification Disease Concept (3).jpg
-Petrification Disease Concept (5).jpg
-Petrification Disease Concept (6).jpg
-
 
 ru:Каменная болезнь

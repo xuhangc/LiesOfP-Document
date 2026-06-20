@@ -1,17 +1,22 @@
 # Grand Exhibition Gallery
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Lorenzini ArcadeGrand Exhibition Conference RoomSaintess of Mercy Statue
-    -Grand Exhibition Gallery** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Grand Exhibition Gallery.jpeg |
+| Transitions | Lorenzini Arcade
+Grand Exhibition Conference Room
+Saintess of Mercy Statue |
+
+**Grand Exhibition Gallery** is a location in *Lies of P*. 
 
     1. Walkthrough
 
-
     1. Characters
--Belle (Initial Location)
+- Belle (Initial Location)
 
     1. Enemies
 

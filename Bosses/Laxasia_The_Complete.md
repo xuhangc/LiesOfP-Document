@@ -1,13 +1,20 @@
 # Laxasia The Complete
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Enemies
 
----
+## Properties
 
-- **location**: Ascension Bridge
-- **items**: * Sad Zealot's Ergo
+| Property | Value |
+|----------|-------|
+| Image | Laxasia The Complete P1.jpeg |
+| Location | Ascension Bridge |
+| Items | * Sad Zealot's Ergo |
 
-    -Laxasia The Complete** is a mandatory boss in *Lies of P*. She is located on Ascension Bridge which is beside the Arche Abbey Prayer Room Stargazer.
+## In-Game Description
+
+*Your sword, Laxasia, swears to protect this tower.|Laxasia The Complete*
+
+**Laxasia The Complete** is a mandatory boss in *Lies of P*. She is located on Ascension Bridge which is beside the Arche Abbey Prayer Room Stargazer.
 
     1. History
       1. Background
@@ -15,9 +22,8 @@ Once known as Adriana, she was a member of the Alchemists who had romantic feeli
 
       1. Lies of P
 
-
     1. Description
--The Alchemist Adriana was baptized by the elixir and she became the first whole being. Everything about her was perfect except the fact that her feelings for one person could not be erased.*
+*The Alchemist Adriana was baptized by the elixir and she became the first whole being. Everything about her was perfect except the fact that her feelings for one person could not be erased.*
 
     1. Gameplay
 Additional Details Required. (IE, weakness, hp, strengths)
@@ -30,39 +36,17 @@ Highly vulnerable to Acid.
 - She is voiced by Kate Kennedy.
 
     1. Achievements/Trophies
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The Complete One Trophy.png
+|The Complete One
+|Kill Laxasia The Complete
+|15G
+|Bronze
+|-
 
     1. Gallery
-
-Laxasia 1.jpeg
-Laxasia 2.jpeg
-Laxasia 3.jpeg
-Laxasia 4.jpeg
-Laxasia 5.jpeg
-Laxasia 6.jpeg
-Laxasia 7.jpeg
-Laxasia 8.jpeg
-Laxasia Before Battle.jpg
-Laxasia Concept Art.jpg
-Laxasia Concept Art (1).jpg
-Laxasia Concept Art (2).jpg
-Laxasia Key Art (1).jpg
-Laxasia Key Art (2).jpg
-Laxasia Key Art (3).jpg
-Laxasia Key Art (6).jpg
-Laxasia Key Art (4).jpg
-Laxasia Key Art (5).jpg
-Laxasia Key Art (7).jpg
-Laxasia Key Art (8).jpg
-Laxasia Key Art (10).jpg
-Laxasia Key Art (9).jpg
-Laxasia Key Art (11).jpg
-Laxasia Key Art (12).jpg
-Laxasia Key Art (13).jpg
-Laxasia Key Art (14).jpg
-Laxasia Key Art (15).jpg
-Laxasia Key Art (18).jpg
-Laxasia Key Art (16).jpg
-Laxasia Key Art (17).jpg
-Laxasia Key Art (19).jpg
-Laxasia Key Art (20).jpg

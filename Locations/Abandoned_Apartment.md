@@ -1,17 +1,21 @@
 # Abandoned Apartment
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Krat Central Station LobbyCollapsed Street
-    -Abandoned Apartment** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Abandoned Apartment.jpeg |
+| Transitions | Krat Central Station Lobby
+Collapsed Street |
+
+**Abandoned Apartment** is a location in *Lies of P*. 
 
     1. Walkthrough
 
-
     1. Characters
--Wandering Merchant
+- Wandering Merchant
 
     1. Enemies
 

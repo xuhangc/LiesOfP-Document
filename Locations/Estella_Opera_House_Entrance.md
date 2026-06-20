@@ -1,21 +1,24 @@
 # Estella Opera House Entrance
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Rosa Isabelle Street EntranceEstella Opera House Stage
-    -Estella Opera House Entrance** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Estella Opera House Entrance.jpeg |
+| Transitions | Rosa Isabelle Street Entrance
+Estella Opera House Stage |
+
+**Estella Opera House Entrance** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Characters
--Adelina Corday
+- Adelina Corday
 
     1. Enemies
 
     1. Items 
 
     1. Gallery
-
-LOP-24.jpg

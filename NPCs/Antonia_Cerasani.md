@@ -1,16 +1,23 @@
 # Antonia Cerasani
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Antonia
-- **location**: Hotel Krat
-- **gender**: Female
-- **status**: Deceased
-- **actor**: Annette Badland
+| Property | Value |
+|----------|-------|
+| Full name | Antonia |
+| Image | File:Antonia.jpg |
+| Location | Hotel Krat |
+| Gender | Female |
+| Status | Deceased |
+| Actor | Annette Badland |
 
-    -Lady Antonia Cerasini** is a character in *Lies of P*.
+## In-Game Description
+
+*Many fail to realize that Krat has many secrets buried beneath.|Antonia*
+
+**Lady Antonia Cerasini** is a character in *Lies of P*.
 
 She is the owner of Hotel Krat, where she provides shelter and aid to Pinocchio. She is originally found in front of a giant portrait of her younger self on the first floor, but permanently relocates to Giuseppe Geppetto's former room on the second floor in Chapter IX.
 
@@ -41,21 +48,7 @@ After defeating the Corrupted Parade Master, the hotel has been ransacked, and A
 
 After Laxasia The Complete is defeated, Antonia will pass away. Polendina is the one meant to reveal this to the player, although Eugénie and Venigni both have dialogue mourning her as well. If Antonia was given the cure, Polendina will claim that her last moments were happy ones, an, the Cherry-Scented Letter will be left on her wheelchair, figting upon read both the Memory Of Beach record and The Story of the Refined Old Lady achievement/trophy. If the cure was not administered, the letter will be absent, and both the record and achievement cannot be obtained.
 
-
     1. Gallery
-
-Antonia Concept Art.jpg
-Antonia_CloseUp.jpg
-Antonia 1.jpeg
-Antonia (1).jpg
-Antonia (2).jpg
-Antonia (5).jpg
-Antonia (4).jpg
-Antonia (3).jpg
-Antonia & Pinocchio Portrait.jpg
-Young Antonia Portrait.jpg|Portrait of a younger Antonia
-Valentine 2026.jpg
-
 
     1. Trivia
 - Antonia gives the player both the Someone's Memory outfit and the Show Off Clothes gesture, wearing the first while using the latter in front of her will make her comment on how Pinocchio looks just like Carlo, and gift a Vivid Ergo Fragment.
@@ -67,9 +60,19 @@ In Carlo Collodi's *The Adventures of Pinocchio*, on which *Lies of P* is based,
 In the novel, Antonio is a carpenter who finds a wooden log that he plans to carve a table leg out of. Upon the piece of wood revealing itself capable of speech, Antonio gifts the log to Geppetto, who turns it into a puppet. Antonia similarly helped raised Carlo, who would later be reborn as the puppet Pinocchio, although she and Geppetto's roles are somewhat reversed; whereas Antonio was the first being to "meet" Pinnochio in the novel, and Geppetto became Pinocchio's adopted father, Geppetto was Carlo's biological father but left the task of raising him up to Antonia and the Monad Charity House.
 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The Story of the Refined Old Lady.png
+|The Story of the Refined Old Lady
+|Find out about the last story of Antonia
+|15G
+|Bronze
+|-
 
     1. References
-
 
 ru:Антония

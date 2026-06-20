@@ -1,12 +1,15 @@
 # Venigni Works
 
-**Category**: Locations
+**Categories:** Locations
 
----
+## Properties
 
-- **title**: Venigni factory
+| Property | Value |
+|----------|-------|
+| Title | Venigni factory |
+| Image | LOP-22.jpg |
 
-    -** is a location in *Lies of P*.
+**** is a location in *Lies of P*.
 
     1. Summary
 N/A
@@ -22,6 +25,5 @@ N/A
 - TBA
 
     1. Gallery
-
 
 ru:Фабрика Вениньи

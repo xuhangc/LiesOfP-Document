@@ -1,14 +1,18 @@
 # Path of Misery
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Moonlight TownSt. Frangelico Cathedral Chapel
+| Property | Value |
+|----------|-------|
+| Image | Path of Misery.png |
+| Transitions | Moonlight Town
+St. Frangelico Cathedral Chapel |
+
 The **Path of Misery** is a location in *Lies of P*. 
 
     1. Walkthrough
-
 
     1. Points of Interest
 

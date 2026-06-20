@@ -1,15 +1,22 @@
 # Slum Resident
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Slum Resident
-- **location**: Path of the Pilgrim
-- **items**: Robber's Shack Key
-- **gender**: Male
-- **status**: Alive
-- **actor**: Phillipe Bosher
+| Property | Value |
+|----------|-------|
+| Full name | Slum Resident |
+| Image | File:Slum Resident 1.jpeg |
+| Location | Path of the Pilgrim |
+| Items | Robber's Shack Key |
+| Gender | Male |
+| Status | Alive |
+| Actor | Phillipe Bosher |
+
+## In-Game Description
+
+*How did you find this place? They sent you, didn't they?|Slum Resident*
 
 The **Slum Resident** is a character in *Lies of P*. He can be found in the Path of the Pilgrim.
 
@@ -23,8 +30,6 @@ Next, follow the path to find the shack in the photo on a hill and the Slum Resi
 If the player walks around the trap and goes to the chest then the Slum Resident will be disappointed that he wont be getting paid for his trickery and leaves.
 
     1. Trivia 
--How he tricks Pinocchio into his trap is similar to Patches, a character from the Souls series that fools players to find treasure and trap them in either a cave or dungeon, Patches also acts as a punishment for players who get "too greedy".
+- How he tricks Pinocchio into his trap is similar to Patches, a character from the Souls series that fools players to find treasure and trap them in either a cave or dungeon, Patches also acts as a punishment for players who get "too greedy".
 
     1. Gallery
-
-Slum Resident.jpeg

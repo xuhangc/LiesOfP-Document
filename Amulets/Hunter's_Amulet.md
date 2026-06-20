@@ -1,12 +1,17 @@
 # Hunter's Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 1.4 (Standard)2.4 (+1)
-- **effect_buff**: Increases Ergo acquisition when killing enemies
+| Property | Value |
+|----------|-------|
+| Image | Hunter's Amulet.png |
+| Category | Amulets |
+| Weight | 1.4 (Standard)
+2.4 (+1) |
+| Effect buff | Increases Ergo acquisition when killing enemies |
+
 The **Hunter's Amulet** is an amulet in *Lies of P*. 
 
     1. Overview
@@ -20,4 +25,4 @@ The **Hunter's Amulet +1** is located in the Relic of Trismegistus Entrance in N
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--The value of Ergo gave rise to a new crime where puppets were used to steal other puppets' Ergo. Sadly, these thieves met their end by the hunter puppets that they themselves created.*
+*The value of Ergo gave rise to a new crime where puppets were used to steal other puppets' Ergo. Sadly, these thieves met their end by the hunter puppets that they themselves created.*

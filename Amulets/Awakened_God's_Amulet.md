@@ -1,12 +1,16 @@
 # Awakened God's Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items, Special Amulets
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 8.7
-- **effect_buff**: Increases Fable Arts damage inflicted on a Staggered enemy
+| Property | Value |
+|----------|-------|
+| Image | Awakened God's Amulet.png |
+| Category | Amulets |
+| Weight | 8.7 |
+| Effect buff | Increases Fable Arts damage inflicted on a Staggered enemy |
+
 The **Awakened God's Amulet** is an amulet in *Lies of P*. 
 
     1. Overview
@@ -17,4 +21,4 @@ Once equipped, it increases the player's Fable Arts damage against staggered ene
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--When God awakens, he will be like a bird who has just cracked open his shell. He will possess tremendous abilities that can change the world yet be as innocent as a child." - Among Simon Manus's sayings*
+*When God awakens, he will be like a bird who has just cracked open his shell. He will possess tremendous abilities that can change the world yet be as innocent as a child." - Among Simon Manus's sayings*

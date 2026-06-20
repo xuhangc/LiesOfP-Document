@@ -1,12 +1,16 @@
 # Corrupted Parade Master
 
-**Category**: Bosses
+**Categories:** Bosses, Enemies, Stubs
 
----
+## Properties
 
-- **location**: Krat Central Station Square
-- **items**: -Full Moonstone (x1)
--Quartz (x1)
+| Property | Value |
+|----------|-------|
+| Image | Corrupted Parade Master.jpeg |
+| Location | Krat Central Station Square |
+| Items | *Full Moonstone (x1)
+*Quartz (x1) |
+
 The **Corrupted Parade Master** is a mandatory boss in *Lies of P*. It is located in Krat Central Station Square in the same place as the Parade Master.
 
     1. Description
@@ -18,8 +22,17 @@ Although it shares some moves with the first version of itself, it is now consid
 A full walkthrough of the boss fight can be seen here
 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:Corrupted Parade Master Trophy.png
+|Corrupted Parade Master
+|Kill the Corrupted Parade Master
+|15G
+|Bronze
+|-
 
     1. Gallery
-
-Corrupted Parade Master 1.jpeg

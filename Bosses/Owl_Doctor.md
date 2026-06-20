@@ -1,11 +1,18 @@
 # Owl Doctor
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Mini-Bosses, Optional Bosses, Stubs
 
----
+## Properties
 
-- **location**: Barren Swamp
-- **items**: *Owl Doctor's Mask
+| Property | Value |
+|----------|-------|
+| Image | Owl Doctor.jpeg |
+| Location | Barren Swamp |
+| Items | *Owl Doctor's Mask |
+
+## In-Game Description
+
+*You are still breathing. I must treat you quickly. Krat cannot have anymore live patients|Owl Doctor*
 
 The **Owl Doctor** is an optional boss in *Lies of P*. He is located in the Barren Swamp.
 
@@ -18,15 +25,27 @@ Meanwhile, the Owl Doctor took a job escorting the Alchemists to St. Frangelico 
 A full walkthrough of the boss fight can be found here
 
     1. Quotes
-
+|-
+|Notices the player:
+- Ah, this must be quite an urgent patient to seek out my humble abode.
+- You are still breathing. I must treat you quickly. Krat cannot have any more live patients.
+- Trust me. It's better this way. It's far nobler to die as a human.
+|-
+|During the battle:
+- In my judgment as a doctor, all should end while they're still humans.
+- And if you are not alive, then you must be dead. That's just logic!
+- No vital signs...you must be dead. I'll dispose of you properly.
+- What was her name? I don't recall...
+When killing a player:
+- It's a doctor's assessment. After all, all civilizations are built on humans.
+|-
+|After defeat:
+- I remember now, my Adelina...
 
     1. Trivia
--He is based on the Owl in the original book, where both he and a Crow diagnosed Pinocchio while he was living with the Blue Fairy.
--He is voiced by Zachary Fall.
+- He is based on the Owl in the original book, where both he and a Crow diagnosed Pinocchio while he was living with the Blue Fairy.
+- He is voiced by Zachary Fall.
 
     1. Gallery
-
-Owl Doctor 1.jpeg
-
 
 ru:Доктор Сыч

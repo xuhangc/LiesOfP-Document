@@ -1,13 +1,16 @@
 # Clark Shore
 
-**Category**: NPCs
+**Categories:** Characters
 
----
+## Properties
 
-- **full name**: Clark Shore
-- **gender**: Male
-- **status**: Deceased
-    -Clark Shore**, better known as **Dr. Cure-All** is a character mentioned in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Full name | Clark Shore |
+| Gender | Male |
+| Status | Deceased |
+
+**Clark Shore**, better known as **Dr. Cure-All** is a character mentioned in *Lies of P*.
 
     1. Background
 Clark Shore was a member of the Alchemists. He regularly created snake oils that were believed to cure various diseases, leading to people dubbing him "Dr. Cure-All". Following the spread of the Petrification Disease throughout Krat, Shore stole records about the disease from the Alchemists. By following the manufacturing processes outlined in the records, Shore produced a "Miracle Cure" and found it to be effective at neutralizing the disease. He subsequently advertised his cure to the public and became rich overnight.

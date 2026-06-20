@@ -1,12 +1,16 @@
 # Nameless One's Amulet
 
-**Category**: Amulets
+**Categories:** Amulets, Equipment, Items, Special Amulets
 
----
+## Properties
 
-- **category**: Amulets
-- **weight**: 8.4
-- **effect_buff**: Has a chance of none being consumed when using Pulse Cells
+| Property | Value |
+|----------|-------|
+| Image | Nameless One's Amulet.png |
+| Category | Amulets |
+| Weight | 8.4 |
+| Effect buff | Has a chance of none being consumed when using Pulse Cells |
+
 The **Nameless One's Amulet** is an amulet in *Lies of P*. 
 
     1. Overview
@@ -17,7 +21,6 @@ Once equipped, it creates a chance that a Pulse Cell won't be consumed when used
     1. Description
 ''An amulet that can be equipped on a puppet. Information and memories that are useful for movement can be imprinted on the symbol to draw out special powers.
 
--There was a time when even puppets were treated as heroes in Krat. This amulet is the vestige of a fireman puppet who has called a hero.*
-
+*There was a time when even puppets were treated as heroes in Krat. This amulet is the vestige of a fireman puppet who has called a hero.*
 
 ru:Амулет Безымянной

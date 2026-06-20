@@ -1,11 +1,15 @@
 # Black Rabbit Hole Key
 
-**Category**: Items
+**Categories:** Collectibles, Items, Keys, Overture, Stubs
 
----
+## Properties
 
-- **category**: Keys
-    -Black Rabbit Hole Keys** are keys in the Overture expansion of *Lies of P*. They are used to gain access to hideouts used by the Black Rabbit Brotherhood.
+| Property | Value |
+|----------|-------|
+| Image | Black Rabbit Hole Keys.png |
+| Category | Keys |
+
+**Black Rabbit Hole Keys** are keys in the Overture expansion of *Lies of P*. They are used to gain access to hideouts used by the Black Rabbit Brotherhood.
 
     1. Key Locations
 
@@ -15,4 +19,4 @@
 ''A weathered but otherwise ordinary-looking key.
 Its head bears the mark of the Black Rabbit Brotherhood.''
 
--A key to the many hideouts prepared by the Black Rabbit Brotherhood in various areas. One member of the brotherhood was prone to losing his key, so they had to make a whole pile of them.*
+*A key to the many hideouts prepared by the Black Rabbit Brotherhood in various areas. One member of the brotherhood was prone to losing his key, so they had to make a whole pile of them.*

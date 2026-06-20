@@ -1,11 +1,15 @@
 # Old Town
 
-**Category**: Locations
+**Categories:** Locations
 
----
+## Properties
 
-- **title**: Old Town
-    -Old Town** is a location in *Lies of P*.
+| Property | Value |
+|----------|-------|
+| Title | Old Town |
+| Image | LOP-25.jpg |
+
+**Old Town** is a location in *Lies of P*.
 
     1. Summary
 N/A
@@ -19,6 +23,3 @@ N/A
 
       1. Items
 - TBA
-
-
-    1. Gallery

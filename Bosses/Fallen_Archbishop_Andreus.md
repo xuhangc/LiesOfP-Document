@@ -1,12 +1,20 @@
 # Fallen Archbishop Andreus
 
-**Category**: Bosses
+**Categories:** Bosses, Characters, Enemies
 
----
+## Properties
 
-- **location**: Archbishop's Altar
-- **items**: *Twisted Angel's Ergo
-    -Fallen Archbishop Andreus** is a mandatory boss in *Lies of P*. He is located in the Archbishop's Altar
+| Property | Value |
+|----------|-------|
+| Image | Fallen Archbishop Andreus.jpeg |
+| Location | Archbishop's Altar |
+| Items | *Twisted Angel's Ergo |
+
+## In-Game Description
+
+*Gold caused even the devout saint to crumble little by little. Unable to acknowledge how corrupt he had become, he escaped into a delusion that he had been chosen by the angel.|Description*
+
+**Fallen Archbishop Andreus** is a mandatory boss in *Lies of P*. He is located in the Archbishop's Altar
 
     1. History
 
@@ -25,19 +33,19 @@ As with all Carcass, Fallen Archbishop Andreus is weak to fire. Weapon that infl
 - "One-Winged Angel" is the title also given to Sephiroth of the Final Fantasy series. It is unknown if this is a coincidence.
 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:Fallen Archbishop Trophy.png
+|Fallen Archbishop
+|Kill Fallen Archbishop Andreus
+|15G
+|Bronze
+|-
 
     1. Gallery
-
-Fallen Archbishop Andreus 1.jpeg
-Fallen Archbishop Andreus 2.jpeg
-Archbishop Andreus Portrait.png|A destroyed portrait of Andreus
-Archbishop Andreus Concept Art.jpg
-Fallen Archbishop Concept Art (1).jpg
-Fallen Archbishop Concept Art (2).jpg
-Fallen Archbishop Concept Art (3).jpg
-Human Archbishop Andreus Concept Art (1).jpg
-Human Archbishop Andreus Concept Art (2).jpg
-
 
 ru:Падший архиепископ Андреас

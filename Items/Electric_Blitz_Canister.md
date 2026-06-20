@@ -1,20 +1,24 @@
 # Electric Blitz Canister
 
-**Category**: Items
+**Categories:** Items, Stubs, Throwing Objects, Usable Items
 
----
+## Properties
 
-- **category**: Throwing Objects
-- **motivity**: D
-- **technique**: D
-- **advance**: B
-- **effect**: Covers area with electricity at the point of impact
+| Property | Value |
+|----------|-------|
+| Image | Electric Blitz Canister.png |
+| Category | Throwing Objects |
+| Motivity | D |
+| Technique | D |
+| Advance | B |
+| Effect | Covers area with electricity at the point of impact |
+
 The **Electric Blitz Canister** is a throwable object in *Lies of P*.
 
     1. Overview
 The Canister has a much shorter range than the Throwing Cell, only capable of being thrown directly in front of the player. Upon landing, it will cover the area with electricity, inflicting Electric Blitz to enemies that enter it.
 
     1. Description
--An electric canister that can be thrown at close range. Create a pool of Electric Blitz where it lands.*
+*An electric canister that can be thrown at close range. Create a pool of Electric Blitz where it lands.*
 
--The Krat Disaster drastically increased the Workshop's battle experience. They produced a steady flow of combat inventions, and some of these disappeared into the hands of black marketeers.*
+*The Krat Disaster drastically increased the Workshop's battle experience. They produced a steady flow of combat inventions, and some of these disappeared into the hands of black marketeers.*

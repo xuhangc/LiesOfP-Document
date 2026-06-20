@@ -1,19 +1,24 @@
 # Center of Venigni Works
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Venigni Works Control RoomMoonlight Town
-    -Center of Venigni Works** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Center of Venigni Works.jpeg |
+| Transitions | Venigni Works Control Room
+Moonlight Town |
+
+**Center of Venigni Works** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Characters
--Pulcinella
+- Pulcinella
 
     1. Enemies
--King's Flame, Fuoco
+- King's Flame, Fuoco
 
     1. Items 
--King's Flame Ergo
+- King's Flame Ergo

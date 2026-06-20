@@ -1,24 +1,28 @@
 # Cerasani Alley
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Krat Central Station PlazaHotel Krat
-    -Ceasani Alley** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Cerasani Alley.png |
+| Transitions | Krat Central Station Plaza
+Hotel Krat |
+
+**Ceasani Alley** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Points of Interest
--Krat Central Station Square
+- Krat Central Station Square
 
     1. Characters
--Wandering Merchant
+- Wandering Merchant
 
     1. Enemies
--Parade Master
+- Parade Master
 
     1. Items
-
 
     1. Navigation

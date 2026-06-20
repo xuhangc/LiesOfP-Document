@@ -1,11 +1,16 @@
 # Path of the Pilgrim
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Archbishop's AltarMalum District
-    -Path of the Pilgrim** is a location in *Lies of P*. It becomes accessible after defeating Fallen Archbishop Andreus and taking the elevator from Archbishop's Altar.
+| Property | Value |
+|----------|-------|
+| Image | Path of the Pilgrim.jpeg |
+| Transitions | Archbishop's Altar
+Malum District |
+
+**Path of the Pilgrim** is a location in *Lies of P*. It becomes accessible after defeating Fallen Archbishop Andreus and taking the elevator from Archbishop's Altar.
 
     1. History
 
@@ -15,7 +20,7 @@ The Path of the Pilgrim is the mountainous path between the Malum District and t
 - Slum Resident (sidequest)
 
     1. Items
--Acidic Crystal Spear
+- Acidic Crystal Spear
 
     1. Trivia
 - The village might be inspired by the city of Catchfools, where most of its populace are animals that committed foolish deeds and suffer for their crimes.

@@ -1,20 +1,23 @@
 # Under the Abyss
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Arche Abbey Cradle of the Gods
-    -Under the Abyss** is a location in *Lies of P*. It is accessible immediately after defeating Simon Manus, Awakened God.
+| Property | Value |
+|----------|-------|
+| Image | Under the Abyss.jpeg |
+| Transitions | Arche Abbey Cradle of the Gods |
+
+**Under the Abyss** is a location in *Lies of P*. It is accessible immediately after defeating Simon Manus, Awakened God.
 
     1. Walkthrough
 
-
     1. Characters
--Geppetto
+- Geppetto
 
     1. Enemies
--Nameless Puppet (Determinate)
+- Nameless Puppet (Determinate)
 
     1. Items
--Nameless Puppet's Ergo
+- Nameless Puppet's Ergo

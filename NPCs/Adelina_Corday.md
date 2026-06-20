@@ -1,17 +1,24 @@
 # Adelina Corday
 
-**Category**: NPCs
+**Categories:** Characters
 
----
+## Properties
 
-- **full name**: Adelina Corday
-- **location**: Estella Opera House
-- **family**: Patricia Corday (sister)
-- **gender**: Female
-- **status**: Deceased
-- **actor**: Emma Noakes
+| Property | Value |
+|----------|-------|
+| Full name | Adelina Corday |
+| Image | File:Adelina Corday.jpeg |
+| Location | Estella Opera House |
+| Family | Patricia Corday (sister) |
+| Gender | Female |
+| Status | Deceased |
+| Actor | Emma Noakes |
 
-    -Adelina Corday** is a character in *Lies of P*. She can be found in the Estella Opera House.
+## In-Game Description
+
+*If I can't match it, then even if I have to break you... Adelina Corday must have it all...|Adelina*
+
+**Adelina Corday** is a character in *Lies of P*. She can be found in the Estella Opera House.
 
     1. Background
 Adelina and her younger sister, Patricia, had big dreams of becoming renowned actresses. In their youth, they exchanged lockets as a symbol of their close bond. In a heartfelt message to her sister, Adelina pledged to always share the stage with her. However, Adelina would tragically break this promise in a devastating manner. During the early years of their careers, Adelina grew jealous over Patricia's voice. Consumed by a desire for fame and glory, she secretly poisoned Patricia, destroying her sister's voice. This cruel act effectively ended Patricia's career, compelling her to become a Stalker. Adelina later regretted this decision but reveled in the spotlight that was now solely hers. She took on numerous roles at the Estella Opera House and released several records, catapulting her to fame and making her the face of Krat. The city adored her, even constructing statues in her honor, fueling Adelina's vanity.
@@ -27,18 +34,6 @@ Bring Polendina a Krat Supply Box to expand his inventory. He will sell the Brig
 
     1. Gallery
 
-Full Adelina Corday.jpg
-Adelina Corday 1.png
-Adelina Corday 1.jpeg|Adelina's corpse
-Adelina Corday Statue.jpeg|Gold statue of Adelina
-Fascination.png|Drawing of Adelina on the cover of "Fascination"
-Adelina Gallery View.jpg
-Adelina Corday Concept Art (1).jpg
-Adelina Corday Concept Art (2).jpg
-Adelina Corday Concept Art (3).jpg
-
-
     1. Reflist
-
 
 ru:Аделина

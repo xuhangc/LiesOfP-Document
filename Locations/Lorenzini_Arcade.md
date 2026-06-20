@@ -1,17 +1,22 @@
 # Lorenzini Arcade
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Estella Opera House StageGrand Exhibition Gallery
-    -Lorenzini Arcade** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Lorenzini Arcade.jpeg |
+| Transitions | Estella Opera House Stage
+Grand Exhibition Gallery |
+
+**Lorenzini Arcade** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Characters
--Geppetto
--Wandering Merchant
+- Geppetto
+- Wandering Merchant
 
     1. Enemies
 

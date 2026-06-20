@@ -1,21 +1,29 @@
 # Giuseppe Geppetto
 
-**Category**: NPCs
+**Categories:** Characters, Deceased
 
----
+## Properties
 
-- **full name**: Giuseppe Geppetto
-- **location**: *Alchemist Bridge
--Hotel Krat
--Estella Opera House Stage
--Arche Abbey Upper Part - Internal Bridge
--Under the Abyss
-- **gender**: Male
-- **family**: Carlo (son)Pinocchio (son/creation)
-- **status**: Determinate
-- **actor**: Anthony Howell
+| Property | Value |
+|----------|-------|
+| Full name | Giuseppe Geppetto |
+| Image | Geppetto.jpeg |
+| Location | *Alchemist Bridge
+*Hotel Krat
+*Estella Opera House Stage
+*Arche Abbey Upper Part - Internal Bridge
+*Under the Abyss |
+| Gender | Male |
+| Family | Carlo (son)
+Pinocchio (son/creation) |
+| Status | Determinate |
+| Actor | Anthony Howell |
 
-    -Giuseppe Geppetto** is a major character in *Lies of P*. He's the designer of most puppets in Krat and the creator of the puppet "P", whom he based on his late son, Carlo. He serves as a fatherly figure to "P", but also has his own agenda.
+## In-Game Description
+
+*You're special, son.|Geppetto*
+
+**Giuseppe Geppetto** is a major character in *Lies of P*. He's the designer of most puppets in Krat and the creator of the puppet "P", whom he based on his late son, Carlo. He serves as a fatherly figure to "P", but also has his own agenda.
 
     1. History
       1. Background
@@ -44,46 +52,40 @@ Pinocchio reaches the Isle of Alchemists and invades Arche Abbey, the base of op
 Geppetto caused the Puppet Frenzy initially as a way to deprive the Alchemists of Ergo, which they were using for their plans to achieve immortality and physical perfection. When Pinocchio rescued Geppetto from the Mad Donkey, seeing that his new puppet was suddenly active, Geppetto's plan pivoted: he realized that if Pinocchio were to collect enough Ergo around Krat, he could use the puppet's P-Organ to truly bring his son back from the dead. Now, in the Cradle of the Gods, Geppetto's plan is almost complete; all he needs now is for Pinocchio to hand over his P-Organ.
 
       1. Lies of P Endings
-    -Real Boy**: If the player agrees to give Geppetto the P-Organ, Geppetto will embrace P before ripping the P-Organ from P's chest, killing him. Geppetto will then use the P-Organ and the Arm of God to revive Carlo, who is then instructed to kill all survivors in the hotel. If players choose to return to the hotel instead of New Game Plus, they will take control of Carlo. Geppetto will have placed all the survivors' Ergos into puppet bodies, transforming them into Carlo's personal servants. Geppetto is pleased with how events played out, especially as Carlo is acting like the perfect son for him; he claims that it now feels like "family". This ending will allow players to pick up Geppetto's Letter on his desk in the upstairs study which is needed to obtain *The Story of One Father* achievement/trophy.
+**Real Boy**: If the player agrees to give Geppetto the P-Organ, Geppetto will embrace P before ripping the P-Organ from P's chest, killing him. Geppetto will then use the P-Organ and the Arm of God to revive Carlo, who is then instructed to kill all survivors in the hotel. If players choose to return to the hotel instead of New Game Plus, they will take control of Carlo. Geppetto will have placed all the survivors' Ergos into puppet bodies, transforming them into Carlo's personal servants. Geppetto is pleased with how events played out, especially as Carlo is acting like the perfect son for him; he claims that it now feels like "family". This ending will allow players to pick up Geppetto's Letter on his desk in the upstairs study which is needed to obtain *The Story of One Father* achievement/trophy.
 
-    -Free From the Puppet Strings:** If the player refused to give Geppetto the P-Organ, Geppetto will become disappointed in P's disobedience and unleash the Nameless Puppet. Once defeated, a cutscene will play that shows Geppetto rushing in to save P from the Nameless Puppet, who attempts to destroy the P-Organ. Geppetto will be impaled, distracting the boss long enough for P to kill it. 
+**Free From the Puppet Strings:** If the player refused to give Geppetto the P-Organ, Geppetto will become disappointed in P's disobedience and unleash the Nameless Puppet. Once defeated, a cutscene will play that shows Geppetto rushing in to save P from the Nameless Puppet, who attempts to destroy the P-Organ. Geppetto will be impaled, distracting the boss long enough for P to kill it. 
 
 If the player has low humanity or chose to keep Sophia alive, the dying Geppetto will curse P, calling him a "useless puppet". 
 
-    -Rise of P:** If the player has high humanity and chose to give Sophia peace, the ending will play out almost identically to the Free from the Puppet Strings Ending, with the following exception: as the dying Geppetto is about to speak, he is astonished to see P shedding tears. Geppetto finally realizes his mistakes and how human P has truly become before expiring from his wound.
+**Rise of P:** If the player has high humanity and chose to give Sophia peace, the ending will play out almost identically to the Free from the Puppet Strings Ending, with the following exception: as the dying Geppetto is about to speak, he is astonished to see P shedding tears. Geppetto finally realizes his mistakes and how human P has truly become before expiring from his wound.
 
     1. Quotes
--When choosing to not give Geppetto the P-Organ:* "Well, I suppose Carlo was... mischievous. It seems you inherited his personality instead of his memories." 
+*When choosing to not give Geppetto the P-Organ:* "Well, I suppose Carlo was... mischievous. It seems you inherited his personality instead of his memories." 
 
     1. Trivia
--Geppetto's design was heavily influenced by the art director's father-in-law.
--The golden pin on his coat shows the Freemasonry "Squares and Compass".
--Geppetto's full name is a mix of Geppetto from the source material and Giuseppe, which is Italian for Joseph and the origins of Geppetto's name.
--Unlike other characters in Hotel Krat, Geppetto does not respond to any emotes Pinocchio performs in front of him.
-    -This is presumably due to Geppetto seeing P as just a puppet rather than his son.
--There are various hints, especially in the endings, that Geppetto holds an idealized view of Carlo that does not truly reflect who Carlo was as a person nor takes into account Carlo's opinions or feelings. The revived Carlo in the Real Boy ending, of whom Geppetto clearly approves, is silently obedient and completely devoted to his father, carrying out his orders to slaughter the hotel's inhabitants without question, whereas the original Carlo hated his father for neglecting him and performed a defiant act to spite Geppetto by giving Romeo his necklace. This notion can be extended to the Rise of P ending: P, housing Carlo's Ergo, was becoming more and more human, and Geppetto failed to recognize that fact, in a sense not acknowledging his son's existence a second time until it was too late. A final clue is that Geppetto used Carlo's own corpse in his plans, even using strings to puppeteer it for combat, regardless of this likely being seen as an act of desecration to his child's memory and bodily autonomy.
--Geppetto is voiced by Anthony Howell, who voiced Margit the Fell Omen/Morgott the Omen King in *Elden Ring*.
+- Geppetto's design was heavily influenced by the art director's father-in-law.
+- The golden pin on his coat shows the Freemasonry "Squares and Compass".
+- Geppetto's full name is a mix of Geppetto from the source material and Giuseppe, which is Italian for Joseph and the origins of Geppetto's name.
+- Unlike other characters in Hotel Krat, Geppetto does not respond to any emotes Pinocchio performs in front of him.
+    - This is presumably due to Geppetto seeing P as just a puppet rather than his son.
+- There are various hints, especially in the endings, that Geppetto holds an idealized view of Carlo that does not truly reflect who Carlo was as a person nor takes into account Carlo's opinions or feelings. The revived Carlo in the Real Boy ending, of whom Geppetto clearly approves, is silently obedient and completely devoted to his father, carrying out his orders to slaughter the hotel's inhabitants without question, whereas the original Carlo hated his father for neglecting him and performed a defiant act to spite Geppetto by giving Romeo his necklace. This notion can be extended to the Rise of P ending: P, housing Carlo's Ergo, was becoming more and more human, and Geppetto failed to recognize that fact, in a sense not acknowledging his son's existence a second time until it was too late. A final clue is that Geppetto used Carlo's own corpse in his plans, even using strings to puppeteer it for combat, regardless of this likely being seen as an act of desecration to his child's memory and bodily autonomy.
+- Geppetto is voiced by Anthony Howell, who voiced Margit the Fell Omen/Morgott the Omen King in *Elden Ring*.
 
     1. Achievement/Trophy 
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The Story of One Father.png
+|The Story of One Father
+|Find out about the last story of Geppetto
+|15G
+|Bronze
+|-
 
     1. Gallery
-
-LOP-36.jpg
-Geppetto Concept Art (1).jpg
-Geppetto Concept Art (2).jpg
-Geppetto Concept Art (3).jpg
-Geppetto Concept Art (4).jpg
-Geppetto Concept Art (5).jpg
-Geppetto Concept Art (6).jpg
-LOP Geppetto (1).jpg
-LOP Geppetto (2).png
-LOP Geppetto (3).jpg
-LOP-4.jpg
-Geppetto by Window.jpg
-Geppetto Hugs Pinocchio.jpg
-Geppetto Shields Pinocchio.jpg
-Geppetto's Death.jpg
-
 
 ru:Джеппетто

@@ -1,15 +1,20 @@
 # The Tracker
 
-**Category**: NPCs
+**Categories:** Characters, Overture
 
----
+## Properties
 
--For the character in the main game, see Alidoro.*
-- **full name**: The Tracker
-- **gender**: Male
-- **status**: Deceased
-- **family**: Eugénie (sister)
-    -The Tracker**, also known as **Alidoro the Hound**, is a character that appears in the Overture expansion of *Lies of P*. He can initially be found in the Elixir Research Zone in front of a new Gold Coin Tree.
+| Property | Value |
+|----------|-------|
+| Full name | The Tracker |
+| Image | File:The Tracker.jpeg |
+| Gender | Male |
+| Status | Deceased |
+| Family | Eugénie (sister) |
+
+*For the character in the main game, see Alidoro.*
+
+**The Tracker**, also known as **Alidoro the Hound**, is a character that appears in the Overture expansion of *Lies of P*. He can initially be found in the Elixir Research Zone in front of a new Gold Coin Tree.
 
     1. History
       1. Background
@@ -18,7 +23,6 @@ The man that would become Alidoro traveled to Krat from a distant land in the fa
 As the years passed, the weight of guilt for his past association with the Alchemists grew unbearable. Alidoro decided to confide in a local reporter named Medoro, recounting his entire story over several months. A deep friendship blossomed between them, yet the Alchemists thwarted Medoro's efforts to expose the truth, tarnishing his reputation in the process.
 
       1. Overture
-
 
       1. Death
 
@@ -33,10 +37,6 @@ Alidoro's potential help against the Two-Faced Overseer, who is wearing over his
 
     1. Gameplay
 
-
     1. Gallery
-
-Overture Alidoro.jpg
-
 
     1. References

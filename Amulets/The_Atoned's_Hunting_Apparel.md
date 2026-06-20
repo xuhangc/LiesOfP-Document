@@ -1,10 +1,14 @@
 # The Atoned's Hunting Apparel
 
-**Category**: Amulets
+**Categories:** Costumes, Equipment, Outfit
 
----
+## Properties
 
-- **category**: Outfit
+| Property | Value |
+|----------|-------|
+| Image | The Atoned's Hunting Apparel.png |
+| Category | Outfit |
+
 The **The Atoned's Hunting Apparel** is an outfit in *Lies of P*.
 
     1. Location
@@ -13,4 +17,4 @@ The outfit is obtained by following the Jeweled Cryptic Vessel. After decrypting
 Once the area is transformed after returning to Krat Central Station, this location can be found at the end of Krat Central Station Street. Using the gesture here will still provide the same rewards if they were not picked up previously.
 
     1. Description
--The hunting apparel of The Atoned. These clothes still bear the wounds of regret and despair. She was proud of protecting people as a Stalker. However, her dignity was crushed when she realized that she had become a guide to hell.*
+*The hunting apparel of The Atoned. These clothes still bear the wounds of regret and despair. She was proud of protecting people as a Stalker. However, her dignity was crushed when she realized that she had become a guide to hell.*

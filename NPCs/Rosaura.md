@@ -1,15 +1,20 @@
 # Rosaura
 
-**Category**: NPCs
+**Categories:** Characters, Overture Characters
 
----
+## Properties
 
-- **full name**: Rosaura
-- **gender**: Female
-- **family**: Carlo (Best friend)  Camille Geppetto (Creator)
-- **status**: Deceased
-- **actor**: Claire Corbett
-    -Rosaura**, is a character in *Lies of P*. She appears in the game’s DLC, *Overture*.
+| Property | Value |
+|----------|-------|
+| Full name | Rosaura |
+| Image | File:Rosaura_first_meeting_outside_the_circus.png |
+| Gender | Female |
+| Family | Carlo (Best friend) 
+ Camille Geppetto (Creator) |
+| Status | Deceased |
+| Actor | Claire Corbett |
+
+**Rosaura**, is a character in *Lies of P*. She appears in the game’s DLC, *Overture*.
 
     1. Appearance
 
@@ -43,8 +48,3 @@ After P returns to his original timeline, he heads over to the Krat City Hall Co
 Her final gift to P is the last piece of the child's drawing, a drawing of her, which completes the image. A drawing of a family, Camille, Rosaura, Carlo, and Geppetto, all at the zoo. The drawing is clearly something Carlo made when he was a child, something based off of a real excursion they had gone on together as a family. On the very back of the drawing is some writing which reads: 'Our beloved son' and 'May your every day be as happy as this one' in two sentences with two different sets of handwriting.
 
     1. Gallery
-
-Rose Shoes Rosaura's shoes.png
-Rosaura's Treasure Ruin's Secret Gathering Location 1.png
-Rosaura's Treasure Ruin's Secret Gathering Location 2.png
-Rosaura & Carlo Drawing.jpg

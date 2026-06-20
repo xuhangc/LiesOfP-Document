@@ -1,15 +1,19 @@
 # Weeping Woman
 
-**Category**: NPCs
+**Categories:** Characters, Stubs
 
----
+## Properties
 
-- **full name**: Weeping Woman
-- **location**: A House at Elysion Boulevard
-- **gender**: Female
-- **status**: Alive
-- **actor**: Emma Noakes
-    -Weeping Woman** is a character in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Full name | Weeping Woman |
+| Image | Weeping Woman.png |
+| Location | A House at Elysion Boulevard |
+| Gender | Female |
+| Status | Alive |
+| Actor | Emma Noakes |
+
+**Weeping Woman** is a character in *Lies of P*. 
 
     1. Biography
 Pinocchio can see her silhouette and communicate with her through the window. The woman is ill and almost blind from the Petrification Disease. 
@@ -22,10 +26,6 @@ Pinocchio can confront her with the truth and tell her **[That's a puppet]** or 
 
     1. Gallery
 
-Weeping Woman Artwork.jpg
-
-
     1. Navigation
-
 
 ru:Рыдающая женщина

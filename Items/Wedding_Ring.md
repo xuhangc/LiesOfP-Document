@@ -1,10 +1,14 @@
 # Wedding Ring
 
-**Category**: Items
+**Categories:** Collectibles, Items, Recollections
 
----
+## Properties
 
-- **category**: Recollections
+| Property | Value |
+|----------|-------|
+| Image | Wedding Ring.png |
+| Category | Recollections |
+
 The **Wedding Ring** is a recollection in *Lies of P*.
 
     1. Overview
@@ -15,9 +19,8 @@ After defeating the King of Puppets, Polendina will leave a letter telling the p
 If the player tells Julian the truth, he will keep the ring and thank the player. After defeating the King of Puppets, Julian will have commited suicide. Interact with his body to recieve the Bloody Wedding Ring.
 
     1. Description
--A ring delicately crafted with precious metals. It looks like the token of a blessed marriage.*
+*A ring delicately crafted with precious metals. It looks like the token of a blessed marriage.*
 
--The ring should have been put on the bride's finger along with blessings. Unfortunately, the bride's body went cold before she could ever receive the ring.*
-
+*The ring should have been put on the bride's finger along with blessings. Unfortunately, the bride's body went cold before she could ever receive the ring.*
 
 ru:Свадебное кольцо

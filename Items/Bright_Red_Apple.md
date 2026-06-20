@@ -1,10 +1,14 @@
 # Bright Red Apple
 
-**Category**: Items
+**Categories:** Collectibles, Items, Recollections
 
----
+## Properties
 
-- **category**: Recollections
+| Property | Value |
+|----------|-------|
+| Image | Bright Red Apple.png |
+| Category | Recollections |
+
 The **Bright Red Apple** is a recollection in *Lies of P*.
 
     1. Overview
@@ -13,8 +17,6 @@ The Bright Red Apple become available to purchase from Polendina for 1,000  afte
 Alternatively, if the player answers a riddle from King of Riddles, Arlecchino incorrectly, they can give the Apple to the golden statue of Adelina in the Estella Opera House to recieve a Trinity Key. However, this will lock the player out of obtaining the record from Adelina.
 
     1. Description
--A fresh red apple. It looks like it's bursting with sweet, refreshing juice. A sweet apple. It is particularly precious in Krat these days.*
+*A fresh red apple. It looks like it's bursting with sweet, refreshing juice. A sweet apple. It is particularly precious in Krat these days.*
 
     1. Gallery
-
-Adelina Corday Statue.jpeg|Gold statue of Adelina in the Opera House

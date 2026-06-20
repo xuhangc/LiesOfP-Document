@@ -1,20 +1,29 @@
 # Sophia Monad
 
-**Category**: NPCs
+**Categories:** Characters
 
----
+## Properties
 
-- **full name**: Sophia
-- **location**: *Hotel Krat
--Saintess of Mercy Statue
--Black Seaside
--Arche Abbey Upper Part - Inside
-- **gender**: Female
-- **family**: Valentinus Monad (father) Isabelle Monad (mother) Lea Monad (sister)
-- **status**: Alive
-- **actor**: Allegra Marland
+| Property | Value |
+|----------|-------|
+| Full name | Sophia |
+| Image | Sophia.jpg |
+| Location | *Hotel Krat
+*Saintess of Mercy Statue
+*Black Seaside
+*Arche Abbey Upper Part - Inside |
+| Gender | Female |
+| Family | Valentinus Monad (father) 
+Isabelle Monad (mother) 
+Lea Monad (sister) |
+| Status | Alive |
+| Actor | Allegra Marland |
 
-    -Sophia Monad** is a character in *Lies of P*. She uses her power to allow Pinocchio to grow stronger with Ergo. Throughout the game, she acts as P's guiding voice and advisor.
+## In-Game Description
+
+*Can you hear me?|Sophia*
+
+**Sophia Monad** is a character in *Lies of P*. She uses her power to allow Pinocchio to grow stronger with Ergo. Throughout the game, she acts as P's guiding voice and advisor.
 
     1. History
       1. Background
@@ -28,7 +37,6 @@ Following her father's passing, his trusted aide, Simon Manus, discovered Sophia
 
 Sophia, longing to end her suffering and thwart Simon's plans, sought out Pinocchio. After searching the entire city for him, she found his body within a hidden train car at Krat Central Station and used her power to bring him to life. With a sense of urgency and purpose, she directed P to meet her at Hotel Krat so that she could explain what was happening. To ensure P's safety, Sophia used her power to rewind time so that he would repeatedly return to the safety of a Stargazer moments before his death. She also used her power to allow P to harness the Ergo he had collected to become stronger. 
 
-
 After arriving at the hotel, P was warmly greeted by Sophia, who wasted no time in providing him with crucial instructions. She directed him to search for Geppetto on Elysion Boulevard so that his questions would be answered and promised to explain the situation upon his return. Before departing, Sophia entrusted P with a pocket watch, a remarkable time-manipulating device that can harness her power of rewinding time to return P to safety should the need arise. After some time, P managed to rescue Geppetto and returned to the hotel. Now, with an opportunity to talk, Sophia disclosed the grim reality facing Krat. The city teetered on the brink of annihilation, grappling with the rapid and relentless spread of the Petrification Disease and the murderous puppets roaming Krat due to the Puppet Frenzy. In a somber yet resolute tone, Sophia unveiled the reason for her search for P - he was Krat's last hope for salvation from the impending catastrophe.
 
 Following P's victorious confrontation with Fallen Archbishop Andreus, and his subsequent return to the hotel, Sophia was informed of the dire situation at St. Frangelico Cathedral. She was saddened to learn that those who had sought sanctuary within the the Cathedral were either slaughtered or transformed into grotesque monsters known as Carcasses. Sophia contemplated on how these unfortunate people could undergo such a monstrous transformation. After all, the Petrification Disease was known for its ability to encase individuals in stone, not transmute them into nightmarish creatures. In light of this, Sophia advised P to investigate the Malum District which was situated in close proximity to the Cathedral and might shed light on the situation.
@@ -39,14 +47,11 @@ After a triumphant victory over Champion Victor and an encounter with the enigma
 
 As events continued to unfold, the hotel was attacked by the Black Rabbit Brotherhood who kidnapped Geppetto. Sophia contacted P through the Ergo waves but was unable to intervene herself. She expressed her relief with P's safe return to the hotel. With a heavy heart, she disclosed the distressing news of Geppetto's kidnapping, attributing it to the Brotherhood's alliance with Red Fox and Black Cat, while strongly suspecting Simon's involvement. Sophia urged P to check how everyone was doing and ask Antonia for information about the concealed passage leading to the Relic of Trismegistus below the hotel.
 
-
 In time, P took a submarine and managed to reach the Isle of Alchemists. To his astonishment, Sophia appeared before him. She confessed that the Sophia he had been conversing with all along had been merely a projection, while her physical form resided at Arche Abbey. Sophia went on to recount how her soul had been fragmented by Simon's misuse of her power. P's awakening at Krat Central Station wasn't primarily to save Krat but to rescue herself. She expressed remorse for misleading P but also conveyed her heartfelt gratitude for everything he had done. Before departing, Sophia entrusted P with the remainder of her power and hoped that her body and spirit would be reunited if she had a peaceful death. 
-
 
 After P fought his way through Arche Abbey and defeated Laxasia The Complete, he discovered the heart-wrenching sight of Sophia's mutated and tormented form. Sophia beseeched P to free her from the shackles of her suffering, allowing her to find peace and release herself from the torment that had plagued her. She imparted a poignant instruction: to take her Ergo, the essence of her being, so that she might remain with him until the very end. P is then faced with a critical decision. Should he refuse Sophia's earnest plea, her torment endures, and she eventually succumbs to the unbearable pain. Yet, if he accepts her request, her Ergo is absorbed, transforming the puppet's once-vibrant hair to a somber shade of gray, signifying the profound connection between them. 
 
 Following the climactic battle that saw Simon's defeat at the Cradle of the Gods within Arche Abbey and the death of Geppetto, P stumbled upon a puppet with ethereal blue hair. In a selfless act that would take a great toll on his own physical well-being, he transferred Sophia's Ergo into the puppet, bringing her back to life.
-
 
 Sophia, filled with boundless joy at the sight of P, who lay unconscious after the taxing ordeal, left him a heartfelt letter. In this message, she explained her intent to remain at Arche Abbey for the time being. She believed that society needed to come to terms with the emergence of puppets as a new form of humanity. Sophia entrusted P to eliminate any remaining threats and aid the people in their process of healing and acceptance.
 
@@ -56,31 +61,27 @@ Sophia's primary role in the game is to allow the player to level up with the Er
 After reaching Black Seaside, Sophia will give the player the remainder of her power. This allows players to freely level up at any Stargazer. Sophia is not encountered again until Arche Abbey Upper Part - Inside, immediately following the defeat of Laxasia The Complete. The player has the option to set Sophia free and give her peace or leave her to suffer. Either action, along with the player's Humanity rating will affect the outcome of the game's Ending. If the player had high humanity and chose to give her peace, their hair will turn to a shade of gray. In addition to that, after refusing Geppetto's request and defeating the Nameless Puppet, players will unlock the Rise of P Ending.
 
     1. Achievement/Trophy
-
+|**Image**
+|**Name**
+|**Criteria**
+|**Gamerscore**
+|**Trophy**
+|-
+|File:The Story of the Blue Butterfly.png
+|The Story of the Blue Butterfly
+|Find out about the last story of Sophia
+|15G
+|Bronze
+|-
 
     1. Trivia
--Sophia is a reference to the Fairy with the Turquoise Hair from the original story (dubbed The Blue Fairy or the Good Fairy in other media). 
--Although this character carries many traits of the "Blue Fairy", actress Allegra Marland stated in an interview that Sophia is more angelic or even god-like, which reflects the character's name, Sophia Monad.  Monad (Greek for Unity) is the Supreme unknowable god in Gnosticism, and Sophia (Greek for Wisdom) is its feminine aspect.
-    -Allegra Marland also played the character Milicent in *Elden Ring*.
-    -Sophia maintains a signature characteristic of the Fairy from the original books in that both have turquoise blue hair. If the player achieves the Rise of P ending, Sophia shares another trait with the Fairy: both die and are brought back to life through Pinocchio's (P's) actions.
--Her transition into a puppet may be reminiscent to Signora Rosaura, a marionette owned by Mangiafuoco that was born from the same tree as Pinocchio in the original story. This is alluded to as her physical body is surrounded by Ergo, making her appear to be strung up like a puppet.
--Sophia's association with butterflies is fitting, as butterflies are ancient symbols of the soul. In several cultures around the world, butterflies and moths are seen as manifestations of the dead; some folk stories depict such creatures emerging from the mouths of the newly deceased to fly off to the Afterlife. Fairies also are typically depicted bearing butterfly wings, a nod to Sophia's inspiration. 
+- Sophia is a reference to the Fairy with the Turquoise Hair from the original story (dubbed The Blue Fairy or the Good Fairy in other media). 
+- Although this character carries many traits of the "Blue Fairy", actress Allegra Marland stated in an interview that Sophia is more angelic or even god-like, which reflects the character's name, Sophia Monad.  Monad (Greek for Unity) is the Supreme unknowable god in Gnosticism, and Sophia (Greek for Wisdom) is its feminine aspect.
+    - Allegra Marland also played the character Milicent in *Elden Ring*.
+    - Sophia maintains a signature characteristic of the Fairy from the original books in that both have turquoise blue hair. If the player achieves the Rise of P ending, Sophia shares another trait with the Fairy: both die and are brought back to life through Pinocchio's (P's) actions.
+- Her transition into a puppet may be reminiscent to Signora Rosaura, a marionette owned by Mangiafuoco that was born from the same tree as Pinocchio in the original story. This is alluded to as her physical body is surrounded by Ergo, making her appear to be strung up like a puppet.
+- Sophia's association with butterflies is fitting, as butterflies are ancient symbols of the soul. In several cultures around the world, butterflies and moths are seen as manifestations of the dead; some folk stories depict such creatures emerging from the mouths of the newly deceased to fly off to the Afterlife. Fairies also are typically depicted bearing butterfly wings, a nod to Sophia's inspiration. 
 
     1. Gallery
-
-LOP-30.jpg
-Sophia 5.jpeg
-Sophia 6.jpeg
-Sophia 7.jpeg
-Sophia 8.jpeg
-Sophia 9.jpeg
-Sophia 10.jpeg
-Sophia Monad Portrait.png
-Sophia Monad Concept Art (1).jpg
-Sophia Monad Concept Art (2).jpg
-Sophia Monad Concept Art (4).jpg
-Sophia Monad Concept Art (3).jpg
-Sophia Monad Concept Art (5).jpg
-
 
 ru:София

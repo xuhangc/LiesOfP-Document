@@ -1,19 +1,24 @@
 # Estella Opera House Stage
 
-**Category**: Locations
+**Categories:** Locations, Stubs
 
----
+## Properties
 
-- **transitions**: Estella Opera House EntranceLorenzini Arcade
-    -Estella Opera House Stage** is a location in *Lies of P*. 
+| Property | Value |
+|----------|-------|
+| Image | Estella Opera House Stage.jpeg |
+| Transitions | Estella Opera House Entrance
+Lorenzini Arcade |
+
+**Estella Opera House Stage** is a location in *Lies of P*. 
 
     1. Walkthrough
 
     1. Characters
--N/A
+- N/A
 
     1. Enemies
--King of Puppets
+- King of Puppets
 
     1. Items
 
