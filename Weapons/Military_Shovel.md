@@ -1,0 +1,55 @@
+# Military Shovel
+
+**Category**: Weapons
+
+---
+
+- **category**: Weapons
+- **weapon_type**: Blunt
+- **durability**: 117/117
+- **weight**: 13.9
+- **slash**: Equal
+- **stab**: Equal
+- **motivity**: C
+- **technique**: C
+- **advance**: None
+- **physical**: 119
+- **chargepc**: 10.05
+- **fablecharge**: 461
+- **damage reduction**: 57.25
+- **blade_skill_atk**: Furious Spinning Slash
+- **blade_skill_atk_charge**: 1
+- **handle_skill_util**: Alter
+- **handle_skill_util_charge**: 1
+    -Military Shovel** is a weapon featured in *Lies of P*.
+
+    1. Overview
+The weapon is obtained by purchasing it from the Wandering Merchant on the second floor of the Abandoned Apartment for 3,500 .
+
+It consists of the **Military Shovel Blade** and **Military Shovel Handle**. As with other normal weapons, both the blade and the handle can be interchanged with other weapons by speaking with Eugénie at Hotel Krat or by interacting with a Stargazer.
+
+    1. Gameplay
+
+      1. Fable Arts
+      -Furious Spinning Slash** (Blade): Spin and slash surrounding enemies. Spin attacks will continue while the attack button is held; if held for a certain time, it triggers a powerful finishing attack. Costs one Fable charge.
+
+      -Alter (Handle)**: Temporarily transforms the weapon handle into its long form and boosts ATK. Costs one Fable charge.
+
+    1. Description
+      1. Blade
+-A military shovel blade made by Venigni Company. The shovel head was sharpened to a fine edge, so it no longer wants to be used as a tool.*
+
+-"If you don't have a weapon to kill puppets with, use a shovel if you have to!" Stalkers followed the orders of their incompetent commander. However, the attack was not on their enemy but on him.*
+
+      1. Handle
+-A military shovel handle made by Venigni Company. It was made to be foldable so it can be easily transported even during long marches.*
+
+-If you ask what gets on a military shovel most often, an innocent person would answer dirt. A person who understands reality would answer human blood.*
+
+    1. Upgrades
+
+
+    1. Gallery
+
+Military Shovel Key Art (1).jpg
+Military Shovel Key Art (2).jpg
